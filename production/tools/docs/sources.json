@@ -1,0 +1,29 @@
+[
+  {
+    "name": "mesh-api",
+    "url": "https://docs.blender.org/api/current/bpy.types.Mesh.html",
+    "file": "mesh-api.html",
+    "sha256": "94ce5fb55dd1b12b8343ebf24e3b758a026a25b7cad1c6c4d2abab8f94e3a40c",
+    "status": "downloaded"
+  },
+  {
+    "name": "compositor-change",
+    "url": "https://developer.blender.org/docs/release_notes/5.0/compositor/",
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "ffmpeg-filters",
+    "url": "https://ffmpeg.org/ffmpeg-filters.html",
+    "file": "ffmpeg-filters.html",
+    "sha256": "e1302dbaea6bc8fca4d43768491e691580f7e1545c9f1e054f1740afe5ddcdc0",
+    "status": "downloaded"
+  },
+  {
+    "name": "networkx-node-link",
+    "url": "https://networkx.org/documentation/stable/reference/readwrite/generated/networkx.readwrite.json_graph.node_link_data.html",
+    "file": "networkx-node-link.html",
+    "sha256": "786ad45b49fa21cc25caf878c641b8e87e7bf6b4a9a08bad9aac713732f1f362",
+    "status": "downloaded"
+  }
+]

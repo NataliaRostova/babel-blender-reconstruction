@@ -1,0 +1,49 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Blender project files & backups (packaged in GitHub Releases)
+*.blend
+*.blend1
+*.blend2
+
+# Root raw reference media & CG copies
+/EXAMPLE.mp4
+/*.jpg
+/*.jpeg
+/*.png
+
+# Extracted raw reference frames & audio
+analysis/frames/
+analysis/reference_audio.wav
+
+# Large deliverables (published via GitHub Releases)
+production/deliverables/*.zip
+production/deliverables/*.mp4
+
+# Binary media & system fonts under production/assets/ (keep JSON provenance records)
+production/assets/**/*.mp4
+production/assets/**/*.png
+production/assets/**/*.jpg
+production/assets/**/*.jpeg
+production/assets/**/*.m4a
+production/assets/**/*.aac
+production/assets/**/*.wav
+production/assets/**/*.mp3
+production/assets/**/*.ttc
+production/assets/**/*.ttf
+production/assets/**/*.otf
+
+# Vendored third-party archive (pinned in production/tools/dependencies.json)
+production/tools/vendor/

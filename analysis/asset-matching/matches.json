@@ -1,0 +1,6750 @@
+{
+  "method": "SIFT / FLANN ratio 0.75 / unique target descriptors / iterative planar RANSAC and inverse reprojection check; non-matches do not prove absence; every positive result still requires visual review",
+  "frames": [
+    276,
+    279,
+    282,
+    285,
+    288,
+    291,
+    294,
+    297,
+    300,
+    303,
+    306,
+    309,
+    312,
+    315,
+    318,
+    321,
+    324,
+    327,
+    330,
+    333,
+    336,
+    339,
+    342,
+    345,
+    348,
+    351,
+    354,
+    357,
+    360,
+    363,
+    366,
+    369,
+    372,
+    375,
+    378,
+    381,
+    384,
+    387,
+    390,
+    393,
+    396,
+    399,
+    402,
+    405,
+    408,
+    411,
+    414,
+    417,
+    420,
+    423,
+    426,
+    429,
+    432,
+    435,
+    438,
+    441,
+    444,
+    447,
+    450,
+    453,
+    456
+  ],
+  "summary": [
+    {
+      "file": "1-1000048979.jpg",
+      "best_frame": 276,
+      "best_inliers": 0,
+      "supported_frames": [],
+      "strong_frames": []
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "best_frame": 312,
+      "best_inliers": 23,
+      "supported_frames": [
+        312
+      ],
+      "strong_frames": [
+        312
+      ]
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "best_frame": 276,
+      "best_inliers": 0,
+      "supported_frames": [],
+      "strong_frames": []
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "best_frame": 420,
+      "best_inliers": 15,
+      "supported_frames": [
+        420
+      ],
+      "strong_frames": []
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "best_frame": 279,
+      "best_inliers": 20,
+      "supported_frames": [
+        279
+      ],
+      "strong_frames": [
+        279
+      ]
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "best_frame": 426,
+      "best_inliers": 31,
+      "supported_frames": [
+        426
+      ],
+      "strong_frames": [
+        426
+      ]
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "best_frame": 330,
+      "best_inliers": 9,
+      "supported_frames": [],
+      "strong_frames": []
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "best_frame": 276,
+      "best_inliers": 0,
+      "supported_frames": [],
+      "strong_frames": []
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "best_frame": 276,
+      "best_inliers": 0,
+      "supported_frames": [],
+      "strong_frames": []
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "best_frame": 276,
+      "best_inliers": 0,
+      "supported_frames": [],
+      "strong_frames": []
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "best_frame": 345,
+      "best_inliers": 16,
+      "supported_frames": [
+        345
+      ],
+      "strong_frames": []
+    }
+  ],
+  "results": [
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 276,
+      "seconds": 9.2,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 276,
+      "seconds": 9.2,
+      "ratio_matches": 27,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 276,
+      "seconds": 9.2,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 276,
+      "seconds": 9.2,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 276,
+      "seconds": 9.2,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 276,
+      "seconds": 9.2,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 276,
+      "seconds": 9.2,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 276,
+      "seconds": 9.2,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 276,
+      "seconds": 9.2,
+      "ratio_matches": 21,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 276,
+      "seconds": 9.2,
+      "ratio_matches": 2,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 276,
+      "seconds": 9.2,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 279,
+      "seconds": 9.3,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 279,
+      "seconds": 9.3,
+      "ratio_matches": 30,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 279,
+      "seconds": 9.3,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 279,
+      "seconds": 9.3,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 279,
+      "seconds": 9.3,
+      "ratio_matches": 33,
+      "planes": [
+        {
+          "inliers": 20,
+          "source_area": 3762.199614280835,
+          "target_area_at1280": 9029.202730263118,
+          "median_residual_at1280": 0.8335108757019043,
+          "source_points": [
+            [
+              872.8305053710938,
+              440.6374816894531
+            ],
+            [
+              863.5364379882812,
+              453.1680908203125
+            ],
+            [
+              898.0641479492188,
+              382.13177490234375
+            ],
+            [
+              924.7217407226562,
+              470.74188232421875
+            ],
+            [
+              863.5364379882812,
+              453.1680908203125
+            ],
+            [
+              879.3899536132812,
+              393.5861511230469
+            ],
+            [
+              901.5211791992188,
+              409.7796936035156
+            ],
+            [
+              895.6263427734375,
+              394.06951904296875
+            ],
+            [
+              889.318115234375,
+              384.6269836425781
+            ],
+            [
+              907.8958740234375,
+              439.8329162597656
+            ],
+            [
+              930.7278442382812,
+              463.4628601074219
+            ],
+            [
+              889.015625,
+              441.3854064941406
+            ],
+            [
+              923.20654296875,
+              421.8118896484375
+            ],
+            [
+              913.3429565429688,
+              411.9279479980469
+            ],
+            [
+              903.1040649414062,
+              387.0478820800781
+            ],
+            [
+              884.9024658203125,
+              412.54559326171875
+            ],
+            [
+              879.7687377929688,
+              417.9299621582031
+            ],
+            [
+              884.4030151367188,
+              443.7768249511719
+            ],
+            [
+              930.9259033203125,
+              459.8772888183594
+            ],
+            [
+              926.1143188476562,
+              467.2349548339844
+            ]
+          ],
+          "target_points_at1920": [
+            [
+              560.8067016601562,
+              711.1502685546875
+            ],
+            [
+              547.7470703125,
+              751.1923217773438
+            ],
+            [
+              575.851318359375,
+              537.2532348632812
+            ],
+            [
+              676.2667236328125,
+              734.0328979492188
+            ],
+            [
+              547.7470703125,
+              751.1923217773438
+            ],
+            [
+              545.8197021484375,
+              580.7886352539062
+            ],
+            [
+              601.8272094726562,
+              606.135986328125
+            ],
+            [
+              577.4475708007812,
+              568.1448974609375
+            ],
+            [
+              560.255126953125,
+              549.7545776367188
+            ],
+            [
+              630.5314331054688,
+              675.8724975585938
+            ],
+            [
+              683.758056640625,
+              713.0433349609375
+            ],
+            [
+              594.52490234375,
+              696.7980346679688
+            ],
+            [
+              647.658935546875,
+              618.3025512695312
+            ],
+            [
+              624.1568603515625,
+              602.1107788085938
+            ],
+            [
+              592.001708984375,
+              546.37158203125
+            ],
+            [
+              572.370361328125,
+              628.2247314453125
+            ],
+            [
+              563.3178100585938,
+              645.478515625
+            ],
+            [
+              586.6357421875,
+              706.976318359375
+            ],
+            [
+              677.9922485351562,
+              705.2470703125
+            ],
+            [
+              679.0697631835938,
+              725.6445922851562
+            ]
+          ]
+        }
+      ],
+      "supported_inliers": 20
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 279,
+      "seconds": 9.3,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 279,
+      "seconds": 9.3,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 279,
+      "seconds": 9.3,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 279,
+      "seconds": 9.3,
+      "ratio_matches": 21,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 279,
+      "seconds": 9.3,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 279,
+      "seconds": 9.3,
+      "ratio_matches": 30,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 282,
+      "seconds": 9.4,
+      "ratio_matches": 27,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 282,
+      "seconds": 9.4,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 282,
+      "seconds": 9.4,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 282,
+      "seconds": 9.4,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 282,
+      "seconds": 9.4,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 282,
+      "seconds": 9.4,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 282,
+      "seconds": 9.4,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 282,
+      "seconds": 9.4,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 282,
+      "seconds": 9.4,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 282,
+      "seconds": 9.4,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 282,
+      "seconds": 9.4,
+      "ratio_matches": 26,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 285,
+      "seconds": 9.5,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 285,
+      "seconds": 9.5,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 285,
+      "seconds": 9.5,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 285,
+      "seconds": 9.5,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 285,
+      "seconds": 9.5,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 285,
+      "seconds": 9.5,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 285,
+      "seconds": 9.5,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 285,
+      "seconds": 9.5,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 285,
+      "seconds": 9.5,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 285,
+      "seconds": 9.5,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 285,
+      "seconds": 9.5,
+      "ratio_matches": 27,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 288,
+      "seconds": 9.6,
+      "ratio_matches": 28,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 288,
+      "seconds": 9.6,
+      "ratio_matches": 27,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 288,
+      "seconds": 9.6,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 288,
+      "seconds": 9.6,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 288,
+      "seconds": 9.6,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 288,
+      "seconds": 9.6,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 288,
+      "seconds": 9.6,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 288,
+      "seconds": 9.6,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 288,
+      "seconds": 9.6,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 288,
+      "seconds": 9.6,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 288,
+      "seconds": 9.6,
+      "ratio_matches": 26,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 291,
+      "seconds": 9.7,
+      "ratio_matches": 21,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 291,
+      "seconds": 9.7,
+      "ratio_matches": 25,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 291,
+      "seconds": 9.7,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 291,
+      "seconds": 9.7,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 291,
+      "seconds": 9.7,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 291,
+      "seconds": 9.7,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 291,
+      "seconds": 9.7,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 291,
+      "seconds": 9.7,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 291,
+      "seconds": 9.7,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 291,
+      "seconds": 9.7,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 291,
+      "seconds": 9.7,
+      "ratio_matches": 27,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 294,
+      "seconds": 9.8,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 294,
+      "seconds": 9.8,
+      "ratio_matches": 27,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 294,
+      "seconds": 9.8,
+      "ratio_matches": 5,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 294,
+      "seconds": 9.8,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 294,
+      "seconds": 9.8,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 294,
+      "seconds": 9.8,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 294,
+      "seconds": 9.8,
+      "ratio_matches": 22,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 294,
+      "seconds": 9.8,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 294,
+      "seconds": 9.8,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 294,
+      "seconds": 9.8,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 294,
+      "seconds": 9.8,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 297,
+      "seconds": 9.9,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 297,
+      "seconds": 9.9,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 297,
+      "seconds": 9.9,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 297,
+      "seconds": 9.9,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 297,
+      "seconds": 9.9,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 297,
+      "seconds": 9.9,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 297,
+      "seconds": 9.9,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 297,
+      "seconds": 9.9,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 297,
+      "seconds": 9.9,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 297,
+      "seconds": 9.9,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 297,
+      "seconds": 9.9,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 300,
+      "seconds": 10.0,
+      "ratio_matches": 27,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 300,
+      "seconds": 10.0,
+      "ratio_matches": 28,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 300,
+      "seconds": 10.0,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 300,
+      "seconds": 10.0,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 300,
+      "seconds": 10.0,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 300,
+      "seconds": 10.0,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 300,
+      "seconds": 10.0,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 300,
+      "seconds": 10.0,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 300,
+      "seconds": 10.0,
+      "ratio_matches": 26,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 300,
+      "seconds": 10.0,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 300,
+      "seconds": 10.0,
+      "ratio_matches": 37,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 303,
+      "seconds": 10.1,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 303,
+      "seconds": 10.1,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 303,
+      "seconds": 10.1,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 303,
+      "seconds": 10.1,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 303,
+      "seconds": 10.1,
+      "ratio_matches": 21,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 303,
+      "seconds": 10.1,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 303,
+      "seconds": 10.1,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 303,
+      "seconds": 10.1,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 303,
+      "seconds": 10.1,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 303,
+      "seconds": 10.1,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 303,
+      "seconds": 10.1,
+      "ratio_matches": 33,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 306,
+      "seconds": 10.2,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 306,
+      "seconds": 10.2,
+      "ratio_matches": 30,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 306,
+      "seconds": 10.2,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 306,
+      "seconds": 10.2,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 306,
+      "seconds": 10.2,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 306,
+      "seconds": 10.2,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 306,
+      "seconds": 10.2,
+      "ratio_matches": 25,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 306,
+      "seconds": 10.2,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 306,
+      "seconds": 10.2,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 306,
+      "seconds": 10.2,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 306,
+      "seconds": 10.2,
+      "ratio_matches": 29,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 309,
+      "seconds": 10.3,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 309,
+      "seconds": 10.3,
+      "ratio_matches": 39,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 309,
+      "seconds": 10.3,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 309,
+      "seconds": 10.3,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 309,
+      "seconds": 10.3,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 309,
+      "seconds": 10.3,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 309,
+      "seconds": 10.3,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 309,
+      "seconds": 10.3,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 309,
+      "seconds": 10.3,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 309,
+      "seconds": 10.3,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 309,
+      "seconds": 10.3,
+      "ratio_matches": 35,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 312,
+      "seconds": 10.4,
+      "ratio_matches": 33,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 312,
+      "seconds": 10.4,
+      "ratio_matches": 50,
+      "planes": [
+        {
+          "inliers": 23,
+          "source_area": 34466.04374711099,
+          "target_area_at1280": 19775.558110218495,
+          "median_residual_at1280": 1.0329622030258179,
+          "source_points": [
+            [
+              465.8875427246094,
+              330.958251953125
+            ],
+            [
+              480.05914306640625,
+              388.20074462890625
+            ],
+            [
+              425.18658447265625,
+              361.54290771484375
+            ],
+            [
+              342.117919921875,
+              328.7416076660156
+            ],
+            [
+              342.117919921875,
+              328.7416076660156
+            ],
+            [
+              614.1554565429688,
+              335.8324279785156
+            ],
+            [
+              584.6634521484375,
+              345.63525390625
+            ],
+            [
+              473.4202880859375,
+              406.1282653808594
+            ],
+            [
+              516.7922973632812,
+              352.1570739746094
+            ],
+            [
+              465.2025146484375,
+              368.86883544921875
+            ],
+            [
+              447.8238830566406,
+              389.6665344238281
+            ],
+            [
+              311.7955627441406,
+              273.43157958984375
+            ],
+            [
+              584.6634521484375,
+              345.63525390625
+            ],
+            [
+              322.0542297363281,
+              260.65802001953125
+            ],
+            [
+              614.1554565429688,
+              335.8324279785156
+            ],
+            [
+              396.3224792480469,
+              366.7102355957031
+            ],
+            [
+              432.1904296875,
+              398.0064697265625
+            ],
+            [
+              463.07891845703125,
+              384.8092346191406
+            ],
+            [
+              498.67034912109375,
+              391.0229797363281
+            ],
+            [
+              465.2025146484375,
+              368.86883544921875
+            ],
+            [
+              487.1000061035156,
+              399.76434326171875
+            ],
+            [
+              311.3210144042969,
+              290.94293212890625
+            ],
+            [
+              411.4980163574219,
+              192.16822814941406
+            ]
+          ],
+          "target_points_at1920": [
+            [
+              922.2958984375,
+              568.6866455078125
+            ],
+            [
+              916.4307861328125,
+              637.2914428710938
+            ],
+            [
+              859.7880249023438,
+              593.9345703125
+            ],
+            [
+              781.839599609375,
+              540.3234252929688
+            ],
+            [
+              781.839599609375,
+              540.3234252929688
+            ],
+            [
+              1102.308837890625,
+              609.1427001953125
+            ],
+            [
+              1059.5745849609375,
+              613.888916015625
+            ],
+            [
+              904.0010375976562,
+              657.4024658203125
+            ],
+            [
+              972.6002197265625,
+              606.3018798828125
+            ],
+            [
+              906.3851318359375,
+              612.4015502929688
+            ],
+            [
+              879.5518798828125,
+              631.150146484375
+            ],
+            [
+              773.1194458007812,
+              477.0631103515625
+            ],
+            [
+              1059.5745849609375,
+              613.888916015625
+            ],
+            [
+              789.0671997070312,
+              463.9334716796875
+            ],
+            [
+              1102.308837890625,
+              609.1427001953125
+            ],
+            [
+              826.173828125,
+              594.5946044921875
+            ],
+            [
+              859.3562622070312,
+              635.8845825195312
+            ],
+            [
+              899.822998046875,
+              628.4276123046875
+            ],
+            [
+              937.27099609375,
+              649.412841796875
+            ],
+            [
+              906.3851318359375,
+              612.4015502929688
+            ],
+            [
+              922.277587890625,
+              653.28857421875
+            ],
+            [
+              766.0818481445312,
+              494.012939453125
+            ],
+            [
+              899.815673828125,
+              417.846923828125
+            ]
+          ]
+        }
+      ],
+      "supported_inliers": 23
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 312,
+      "seconds": 10.4,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 312,
+      "seconds": 10.4,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 312,
+      "seconds": 10.4,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 312,
+      "seconds": 10.4,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 312,
+      "seconds": 10.4,
+      "ratio_matches": 25,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 312,
+      "seconds": 10.4,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 312,
+      "seconds": 10.4,
+      "ratio_matches": 28,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 312,
+      "seconds": 10.4,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 312,
+      "seconds": 10.4,
+      "ratio_matches": 30,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 315,
+      "seconds": 10.5,
+      "ratio_matches": 21,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 315,
+      "seconds": 10.5,
+      "ratio_matches": 28,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 315,
+      "seconds": 10.5,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 315,
+      "seconds": 10.5,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 315,
+      "seconds": 10.5,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 315,
+      "seconds": 10.5,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 315,
+      "seconds": 10.5,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 315,
+      "seconds": 10.5,
+      "ratio_matches": 21,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 315,
+      "seconds": 10.5,
+      "ratio_matches": 25,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 315,
+      "seconds": 10.5,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 315,
+      "seconds": 10.5,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 318,
+      "seconds": 10.6,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 318,
+      "seconds": 10.6,
+      "ratio_matches": 27,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 318,
+      "seconds": 10.6,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 318,
+      "seconds": 10.6,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 318,
+      "seconds": 10.6,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 318,
+      "seconds": 10.6,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 318,
+      "seconds": 10.6,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 318,
+      "seconds": 10.6,
+      "ratio_matches": 22,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 318,
+      "seconds": 10.6,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 318,
+      "seconds": 10.6,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 318,
+      "seconds": 10.6,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 321,
+      "seconds": 10.7,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 321,
+      "seconds": 10.7,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 321,
+      "seconds": 10.7,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 321,
+      "seconds": 10.7,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 321,
+      "seconds": 10.7,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 321,
+      "seconds": 10.7,
+      "ratio_matches": 6,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 321,
+      "seconds": 10.7,
+      "ratio_matches": 22,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 321,
+      "seconds": 10.7,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 321,
+      "seconds": 10.7,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 321,
+      "seconds": 10.7,
+      "ratio_matches": 6,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 321,
+      "seconds": 10.7,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 324,
+      "seconds": 10.8,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 324,
+      "seconds": 10.8,
+      "ratio_matches": 36,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 324,
+      "seconds": 10.8,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 324,
+      "seconds": 10.8,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 324,
+      "seconds": 10.8,
+      "ratio_matches": 22,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 324,
+      "seconds": 10.8,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 324,
+      "seconds": 10.8,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 324,
+      "seconds": 10.8,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 324,
+      "seconds": 10.8,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 324,
+      "seconds": 10.8,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 324,
+      "seconds": 10.8,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 327,
+      "seconds": 10.9,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 327,
+      "seconds": 10.9,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 327,
+      "seconds": 10.9,
+      "ratio_matches": 5,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 327,
+      "seconds": 10.9,
+      "ratio_matches": 5,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 327,
+      "seconds": 10.9,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 327,
+      "seconds": 10.9,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 327,
+      "seconds": 10.9,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 327,
+      "seconds": 10.9,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 327,
+      "seconds": 10.9,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 327,
+      "seconds": 10.9,
+      "ratio_matches": 5,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 327,
+      "seconds": 10.9,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 330,
+      "seconds": 11.0,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 330,
+      "seconds": 11.0,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 330,
+      "seconds": 11.0,
+      "ratio_matches": 5,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 330,
+      "seconds": 11.0,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 330,
+      "seconds": 11.0,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 330,
+      "seconds": 11.0,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 330,
+      "seconds": 11.0,
+      "ratio_matches": 31,
+      "planes": [
+        {
+          "inliers": 9,
+          "source_area": 4434.413783334196,
+          "target_area_at1280": 2949.7659284323454,
+          "median_residual_at1280": 0.8478569984436035,
+          "source_points": [
+            [
+              456.3652648925781,
+              357.6826171875
+            ],
+            [
+              447.9711608886719,
+              388.6383972167969
+            ],
+            [
+              369.3464660644531,
+              394.828857421875
+            ],
+            [
+              448.253662109375,
+              375.78033447265625
+            ],
+            [
+              384.2001647949219,
+              373.73199462890625
+            ],
+            [
+              441.1729431152344,
+              371.3932189941406
+            ],
+            [
+              448.253662109375,
+              375.78033447265625
+            ],
+            [
+              480.9971618652344,
+              434.3302001953125
+            ],
+            [
+              384.9901123046875,
+              391.35064697265625
+            ]
+          ],
+          "target_points_at1920": [
+            [
+              1447.68359375,
+              844.71826171875
+            ],
+            [
+              1478.601806640625,
+              821.22021484375
+            ],
+            [
+              1560.7275390625,
+              876.8600463867188
+            ],
+            [
+              1469.60546875,
+              830.8621826171875
+            ],
+            [
+              1528.372314453125,
+              883.6014404296875
+            ],
+            [
+              1471.48486328125,
+              840.7091064453125
+            ],
+            [
+              1469.60546875,
+              830.8621826171875
+            ],
+            [
+              1480.9024658203125,
+              752.681396484375
+            ],
+            [
+              1541.92236328125,
+              864.6224365234375
+            ]
+          ]
+        }
+      ],
+      "supported_inliers": 9
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 330,
+      "seconds": 11.0,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 330,
+      "seconds": 11.0,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 330,
+      "seconds": 11.0,
+      "ratio_matches": 6,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 330,
+      "seconds": 11.0,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 333,
+      "seconds": 11.1,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 333,
+      "seconds": 11.1,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 333,
+      "seconds": 11.1,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 333,
+      "seconds": 11.1,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 333,
+      "seconds": 11.1,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 333,
+      "seconds": 11.1,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 333,
+      "seconds": 11.1,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 333,
+      "seconds": 11.1,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 333,
+      "seconds": 11.1,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 333,
+      "seconds": 11.1,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 333,
+      "seconds": 11.1,
+      "ratio_matches": 22,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 336,
+      "seconds": 11.2,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 336,
+      "seconds": 11.2,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 336,
+      "seconds": 11.2,
+      "ratio_matches": 5,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 336,
+      "seconds": 11.2,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 336,
+      "seconds": 11.2,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 336,
+      "seconds": 11.2,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 336,
+      "seconds": 11.2,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 336,
+      "seconds": 11.2,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 336,
+      "seconds": 11.2,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 336,
+      "seconds": 11.2,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 336,
+      "seconds": 11.2,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 339,
+      "seconds": 11.3,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 339,
+      "seconds": 11.3,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 339,
+      "seconds": 11.3,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 339,
+      "seconds": 11.3,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 339,
+      "seconds": 11.3,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 339,
+      "seconds": 11.3,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 339,
+      "seconds": 11.3,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 339,
+      "seconds": 11.3,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 339,
+      "seconds": 11.3,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 339,
+      "seconds": 11.3,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 339,
+      "seconds": 11.3,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 342,
+      "seconds": 11.4,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 342,
+      "seconds": 11.4,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 342,
+      "seconds": 11.4,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 342,
+      "seconds": 11.4,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 342,
+      "seconds": 11.4,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 342,
+      "seconds": 11.4,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 342,
+      "seconds": 11.4,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 342,
+      "seconds": 11.4,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 342,
+      "seconds": 11.4,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 342,
+      "seconds": 11.4,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 342,
+      "seconds": 11.4,
+      "ratio_matches": 29,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 345,
+      "seconds": 11.5,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 345,
+      "seconds": 11.5,
+      "ratio_matches": 27,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 345,
+      "seconds": 11.5,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 345,
+      "seconds": 11.5,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 345,
+      "seconds": 11.5,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 345,
+      "seconds": 11.5,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 345,
+      "seconds": 11.5,
+      "ratio_matches": 21,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 345,
+      "seconds": 11.5,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 345,
+      "seconds": 11.5,
+      "ratio_matches": 27,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 345,
+      "seconds": 11.5,
+      "ratio_matches": 5,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 345,
+      "seconds": 11.5,
+      "ratio_matches": 40,
+      "planes": [
+        {
+          "inliers": 16,
+          "source_area": 20867.40355992969,
+          "target_area_at1280": 7786.015604685992,
+          "median_residual_at1280": 0.8248834609985352,
+          "source_points": [
+            [
+              535.4488525390625,
+              301.8880615234375
+            ],
+            [
+              524.7717895507812,
+              323.58746337890625
+            ],
+            [
+              514.9051513671875,
+              296.64605712890625
+            ],
+            [
+              408.8006286621094,
+              343.9326171875
+            ],
+            [
+              471.9390563964844,
+              267.3441162109375
+            ],
+            [
+              497.85711669921875,
+              258.64544677734375
+            ],
+            [
+              433.21337890625,
+              393.1386413574219
+            ],
+            [
+              491.2285461425781,
+              277.07666015625
+            ],
+            [
+              567.300048828125,
+              307.37432861328125
+            ],
+            [
+              376.6053161621094,
+              365.3281555175781
+            ],
+            [
+              574.1444091796875,
+              340.66546630859375
+            ],
+            [
+              433.21337890625,
+              393.1386413574219
+            ],
+            [
+              478.7685241699219,
+              238.84902954101562
+            ],
+            [
+              579.0772094726562,
+              327.9117431640625
+            ],
+            [
+              579.3363037109375,
+              299.4394226074219
+            ],
+            [
+              351.8719482421875,
+              319.7726135253906
+            ]
+          ],
+          "target_points_at1920": [
+            [
+              1238.3128662109375,
+              579.9984130859375
+            ],
+            [
+              1216.489501953125,
+              586.9974975585938
+            ],
+            [
+              1228.01171875,
+              561.65087890625
+            ],
+            [
+              1130.5462646484375,
+              525.992431640625
+            ],
+            [
+              1218.687255859375,
+              515.8897094726562
+            ],
+            [
+              1241.47021484375,
+              526.23681640625
+            ],
+            [
+              1117.230712890625,
+              571.325439453125
+            ],
+            [
+              1221.702880859375,
+              534.592529296875
+            ],
+            [
+              1254.54443359375,
+              606.0139770507812
+            ],
+            [
+              1098.9039306640625,
+              516.9512939453125
+            ],
+            [
+              1238.7923583984375,
+              633.6549682617188
+            ],
+            [
+              1117.230712890625,
+              571.325439453125
+            ],
+            [
+              1239.4134521484375,
+              498.69024658203125
+            ],
+            [
+              1251.855712890625,
+              626.7908325195312
+            ],
+            [
+              1270.3974609375,
+              607.7144775390625
+            ],
+            [
+              1108.7509765625,
+              471.22137451171875
+            ]
+          ]
+        }
+      ],
+      "supported_inliers": 16
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 348,
+      "seconds": 11.6,
+      "ratio_matches": 29,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 348,
+      "seconds": 11.6,
+      "ratio_matches": 31,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 348,
+      "seconds": 11.6,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 348,
+      "seconds": 11.6,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 348,
+      "seconds": 11.6,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 348,
+      "seconds": 11.6,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 348,
+      "seconds": 11.6,
+      "ratio_matches": 22,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 348,
+      "seconds": 11.6,
+      "ratio_matches": 28,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 348,
+      "seconds": 11.6,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 348,
+      "seconds": 11.6,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 348,
+      "seconds": 11.6,
+      "ratio_matches": 45,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 351,
+      "seconds": 11.7,
+      "ratio_matches": 22,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 351,
+      "seconds": 11.7,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 351,
+      "seconds": 11.7,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 351,
+      "seconds": 11.7,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 351,
+      "seconds": 11.7,
+      "ratio_matches": 5,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 351,
+      "seconds": 11.7,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 351,
+      "seconds": 11.7,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 351,
+      "seconds": 11.7,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 351,
+      "seconds": 11.7,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 351,
+      "seconds": 11.7,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 351,
+      "seconds": 11.7,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 354,
+      "seconds": 11.8,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 354,
+      "seconds": 11.8,
+      "ratio_matches": 32,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 354,
+      "seconds": 11.8,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 354,
+      "seconds": 11.8,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 354,
+      "seconds": 11.8,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 354,
+      "seconds": 11.8,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 354,
+      "seconds": 11.8,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 354,
+      "seconds": 11.8,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 354,
+      "seconds": 11.8,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 354,
+      "seconds": 11.8,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 354,
+      "seconds": 11.8,
+      "ratio_matches": 32,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 357,
+      "seconds": 11.9,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 357,
+      "seconds": 11.9,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 357,
+      "seconds": 11.9,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 357,
+      "seconds": 11.9,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 357,
+      "seconds": 11.9,
+      "ratio_matches": 21,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 357,
+      "seconds": 11.9,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 357,
+      "seconds": 11.9,
+      "ratio_matches": 26,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 357,
+      "seconds": 11.9,
+      "ratio_matches": 25,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 357,
+      "seconds": 11.9,
+      "ratio_matches": 26,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 357,
+      "seconds": 11.9,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 357,
+      "seconds": 11.9,
+      "ratio_matches": 36,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 360,
+      "seconds": 12.0,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 360,
+      "seconds": 12.0,
+      "ratio_matches": 28,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 360,
+      "seconds": 12.0,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 360,
+      "seconds": 12.0,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 360,
+      "seconds": 12.0,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 360,
+      "seconds": 12.0,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 360,
+      "seconds": 12.0,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 360,
+      "seconds": 12.0,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 360,
+      "seconds": 12.0,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 360,
+      "seconds": 12.0,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 360,
+      "seconds": 12.0,
+      "ratio_matches": 32,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 363,
+      "seconds": 12.1,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 363,
+      "seconds": 12.1,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 363,
+      "seconds": 12.1,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 363,
+      "seconds": 12.1,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 363,
+      "seconds": 12.1,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 363,
+      "seconds": 12.1,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 363,
+      "seconds": 12.1,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 363,
+      "seconds": 12.1,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 363,
+      "seconds": 12.1,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 363,
+      "seconds": 12.1,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 363,
+      "seconds": 12.1,
+      "ratio_matches": 25,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 366,
+      "seconds": 12.2,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 366,
+      "seconds": 12.2,
+      "ratio_matches": 22,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 366,
+      "seconds": 12.2,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 366,
+      "seconds": 12.2,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 366,
+      "seconds": 12.2,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 366,
+      "seconds": 12.2,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 366,
+      "seconds": 12.2,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 366,
+      "seconds": 12.2,
+      "ratio_matches": 25,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 366,
+      "seconds": 12.2,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 366,
+      "seconds": 12.2,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 366,
+      "seconds": 12.2,
+      "ratio_matches": 27,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 369,
+      "seconds": 12.3,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 369,
+      "seconds": 12.3,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 369,
+      "seconds": 12.3,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 369,
+      "seconds": 12.3,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 369,
+      "seconds": 12.3,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 369,
+      "seconds": 12.3,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 369,
+      "seconds": 12.3,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 369,
+      "seconds": 12.3,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 369,
+      "seconds": 12.3,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 369,
+      "seconds": 12.3,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 369,
+      "seconds": 12.3,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 372,
+      "seconds": 12.4,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 372,
+      "seconds": 12.4,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 372,
+      "seconds": 12.4,
+      "ratio_matches": 6,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 372,
+      "seconds": 12.4,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 372,
+      "seconds": 12.4,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 372,
+      "seconds": 12.4,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 372,
+      "seconds": 12.4,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 372,
+      "seconds": 12.4,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 372,
+      "seconds": 12.4,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 372,
+      "seconds": 12.4,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 372,
+      "seconds": 12.4,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 375,
+      "seconds": 12.5,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 375,
+      "seconds": 12.5,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 375,
+      "seconds": 12.5,
+      "ratio_matches": 6,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 375,
+      "seconds": 12.5,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 375,
+      "seconds": 12.5,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 375,
+      "seconds": 12.5,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 375,
+      "seconds": 12.5,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 375,
+      "seconds": 12.5,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 375,
+      "seconds": 12.5,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 375,
+      "seconds": 12.5,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 375,
+      "seconds": 12.5,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 378,
+      "seconds": 12.6,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 378,
+      "seconds": 12.6,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 378,
+      "seconds": 12.6,
+      "ratio_matches": 3,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 378,
+      "seconds": 12.6,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 378,
+      "seconds": 12.6,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 378,
+      "seconds": 12.6,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 378,
+      "seconds": 12.6,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 378,
+      "seconds": 12.6,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 378,
+      "seconds": 12.6,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 378,
+      "seconds": 12.6,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 378,
+      "seconds": 12.6,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 381,
+      "seconds": 12.7,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 381,
+      "seconds": 12.7,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 381,
+      "seconds": 12.7,
+      "ratio_matches": 4,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 381,
+      "seconds": 12.7,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 381,
+      "seconds": 12.7,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 381,
+      "seconds": 12.7,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 381,
+      "seconds": 12.7,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 381,
+      "seconds": 12.7,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 381,
+      "seconds": 12.7,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 381,
+      "seconds": 12.7,
+      "ratio_matches": 5,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 381,
+      "seconds": 12.7,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 384,
+      "seconds": 12.8,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 384,
+      "seconds": 12.8,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 384,
+      "seconds": 12.8,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 384,
+      "seconds": 12.8,
+      "ratio_matches": 6,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 384,
+      "seconds": 12.8,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 384,
+      "seconds": 12.8,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 384,
+      "seconds": 12.8,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 384,
+      "seconds": 12.8,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 384,
+      "seconds": 12.8,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 384,
+      "seconds": 12.8,
+      "ratio_matches": 5,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 384,
+      "seconds": 12.8,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 387,
+      "seconds": 12.9,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 387,
+      "seconds": 12.9,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 387,
+      "seconds": 12.9,
+      "ratio_matches": 0,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 387,
+      "seconds": 12.9,
+      "ratio_matches": 2,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 387,
+      "seconds": 12.9,
+      "ratio_matches": 5,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 387,
+      "seconds": 12.9,
+      "ratio_matches": 3,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 387,
+      "seconds": 12.9,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 387,
+      "seconds": 12.9,
+      "ratio_matches": 4,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 387,
+      "seconds": 12.9,
+      "ratio_matches": 5,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 387,
+      "seconds": 12.9,
+      "ratio_matches": 3,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 387,
+      "seconds": 12.9,
+      "ratio_matches": 6,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 390,
+      "seconds": 13.0,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 390,
+      "seconds": 13.0,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 390,
+      "seconds": 13.0,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 390,
+      "seconds": 13.0,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 390,
+      "seconds": 13.0,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 390,
+      "seconds": 13.0,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 390,
+      "seconds": 13.0,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 390,
+      "seconds": 13.0,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 390,
+      "seconds": 13.0,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 390,
+      "seconds": 13.0,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 390,
+      "seconds": 13.0,
+      "ratio_matches": 21,
+      "planes": [
+        {
+          "inliers": 8,
+          "source_area": 201572.9371316281,
+          "target_area_at1280": 58806.79048112687,
+          "median_residual_at1280": 0.0,
+          "source_points": [
+            [
+              6.979717254638672,
+              705.4174194335938
+            ],
+            [
+              6.979717254638672,
+              705.4174194335938
+            ],
+            [
+              639.6032104492188,
+              315.8748474121094
+            ],
+            [
+              873.536376953125,
+              394.5549011230469
+            ],
+            [
+              639.6032104492188,
+              315.8748474121094
+            ],
+            [
+              873.536376953125,
+              394.5549011230469
+            ],
+            [
+              1216.7955322265625,
+              574.0442504882812
+            ],
+            [
+              1216.7955322265625,
+              574.0442504882812
+            ]
+          ],
+          "target_points_at1920": [
+            [
+              1872.484619140625,
+              198.20657348632812
+            ],
+            [
+              1872.484619140625,
+              198.20657348632812
+            ],
+            [
+              1836.455078125,
+              902.8046875
+            ],
+            [
+              1815.094970703125,
+              932.6163330078125
+            ],
+            [
+              1836.455078125,
+              902.8046875
+            ],
+            [
+              1815.094970703125,
+              932.6163330078125
+            ],
+            [
+              1502.83154296875,
+              561.03173828125
+            ],
+            [
+              1502.83154296875,
+              561.03173828125
+            ]
+          ]
+        }
+      ],
+      "supported_inliers": 8
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 393,
+      "seconds": 13.1,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 393,
+      "seconds": 13.1,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 393,
+      "seconds": 13.1,
+      "ratio_matches": 6,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 393,
+      "seconds": 13.1,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 393,
+      "seconds": 13.1,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 393,
+      "seconds": 13.1,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 393,
+      "seconds": 13.1,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 393,
+      "seconds": 13.1,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 393,
+      "seconds": 13.1,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 393,
+      "seconds": 13.1,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 393,
+      "seconds": 13.1,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 396,
+      "seconds": 13.2,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 396,
+      "seconds": 13.2,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 396,
+      "seconds": 13.2,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 396,
+      "seconds": 13.2,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 396,
+      "seconds": 13.2,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 396,
+      "seconds": 13.2,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 396,
+      "seconds": 13.2,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 396,
+      "seconds": 13.2,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 396,
+      "seconds": 13.2,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 396,
+      "seconds": 13.2,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 396,
+      "seconds": 13.2,
+      "ratio_matches": 21,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 399,
+      "seconds": 13.3,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 399,
+      "seconds": 13.3,
+      "ratio_matches": 26,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 399,
+      "seconds": 13.3,
+      "ratio_matches": 6,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 399,
+      "seconds": 13.3,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 399,
+      "seconds": 13.3,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 399,
+      "seconds": 13.3,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 399,
+      "seconds": 13.3,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 399,
+      "seconds": 13.3,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 399,
+      "seconds": 13.3,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 399,
+      "seconds": 13.3,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 399,
+      "seconds": 13.3,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 402,
+      "seconds": 13.4,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 402,
+      "seconds": 13.4,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 402,
+      "seconds": 13.4,
+      "ratio_matches": 3,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 402,
+      "seconds": 13.4,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 402,
+      "seconds": 13.4,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 402,
+      "seconds": 13.4,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 402,
+      "seconds": 13.4,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 402,
+      "seconds": 13.4,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 402,
+      "seconds": 13.4,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 402,
+      "seconds": 13.4,
+      "ratio_matches": 4,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 402,
+      "seconds": 13.4,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 405,
+      "seconds": 13.5,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 405,
+      "seconds": 13.5,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 405,
+      "seconds": 13.5,
+      "ratio_matches": 2,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 405,
+      "seconds": 13.5,
+      "ratio_matches": 6,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 405,
+      "seconds": 13.5,
+      "ratio_matches": 6,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 405,
+      "seconds": 13.5,
+      "ratio_matches": 6,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 405,
+      "seconds": 13.5,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 405,
+      "seconds": 13.5,
+      "ratio_matches": 4,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 405,
+      "seconds": 13.5,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 405,
+      "seconds": 13.5,
+      "ratio_matches": 2,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 405,
+      "seconds": 13.5,
+      "ratio_matches": 6,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 408,
+      "seconds": 13.6,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 408,
+      "seconds": 13.6,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 408,
+      "seconds": 13.6,
+      "ratio_matches": 4,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 408,
+      "seconds": 13.6,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 408,
+      "seconds": 13.6,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 408,
+      "seconds": 13.6,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 408,
+      "seconds": 13.6,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 408,
+      "seconds": 13.6,
+      "ratio_matches": 6,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 408,
+      "seconds": 13.6,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 408,
+      "seconds": 13.6,
+      "ratio_matches": 5,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 408,
+      "seconds": 13.6,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 411,
+      "seconds": 13.7,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 411,
+      "seconds": 13.7,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 411,
+      "seconds": 13.7,
+      "ratio_matches": 5,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 411,
+      "seconds": 13.7,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 411,
+      "seconds": 13.7,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 411,
+      "seconds": 13.7,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 411,
+      "seconds": 13.7,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 411,
+      "seconds": 13.7,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 411,
+      "seconds": 13.7,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 411,
+      "seconds": 13.7,
+      "ratio_matches": 5,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 411,
+      "seconds": 13.7,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 414,
+      "seconds": 13.8,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 414,
+      "seconds": 13.8,
+      "ratio_matches": 26,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 414,
+      "seconds": 13.8,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 414,
+      "seconds": 13.8,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 414,
+      "seconds": 13.8,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 414,
+      "seconds": 13.8,
+      "ratio_matches": 21,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 414,
+      "seconds": 13.8,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 414,
+      "seconds": 13.8,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 414,
+      "seconds": 13.8,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 414,
+      "seconds": 13.8,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 414,
+      "seconds": 13.8,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 417,
+      "seconds": 13.9,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 417,
+      "seconds": 13.9,
+      "ratio_matches": 21,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 417,
+      "seconds": 13.9,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 417,
+      "seconds": 13.9,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 417,
+      "seconds": 13.9,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 417,
+      "seconds": 13.9,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 417,
+      "seconds": 13.9,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 417,
+      "seconds": 13.9,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 417,
+      "seconds": 13.9,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 417,
+      "seconds": 13.9,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 417,
+      "seconds": 13.9,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 420,
+      "seconds": 14.0,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 420,
+      "seconds": 14.0,
+      "ratio_matches": 28,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 420,
+      "seconds": 14.0,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 420,
+      "seconds": 14.0,
+      "ratio_matches": 26,
+      "planes": [
+        {
+          "inliers": 15,
+          "source_area": 23352.177552413195,
+          "target_area_at1280": 10643.344652954489,
+          "median_residual_at1280": 0.536411702632904,
+          "source_points": [
+            [
+              633.7586669921875,
+              472.05096435546875
+            ],
+            [
+              633.7586669921875,
+              472.05096435546875
+            ],
+            [
+              798.5349731445312,
+              417.9585876464844
+            ],
+            [
+              653.185302734375,
+              539.2291259765625
+            ],
+            [
+              697.3912353515625,
+              538.1611328125
+            ],
+            [
+              674.4193115234375,
+              484.9338073730469
+            ],
+            [
+              743.7034301757812,
+              534.6356201171875
+            ],
+            [
+              743.7034301757812,
+              534.6356201171875
+            ],
+            [
+              763.8557739257812,
+              438.6310729980469
+            ],
+            [
+              818.0440673828125,
+              388.0606384277344
+            ],
+            [
+              633.7586669921875,
+              472.05096435546875
+            ],
+            [
+              674.4193115234375,
+              484.9338073730469
+            ],
+            [
+              552.6882934570312,
+              427.134521484375
+            ],
+            [
+              652.95556640625,
+              515.6924438476562
+            ],
+            [
+              626.8775024414062,
+              499.7286682128906
+            ]
+          ],
+          "target_points_at1920": [
+            [
+              577.6888427734375,
+              582.5318603515625
+            ],
+            [
+              577.6888427734375,
+              582.5318603515625
+            ],
+            [
+              750.8143310546875,
+              608.9232788085938
+            ],
+            [
+              564.107177734375,
+              652.040771484375
+            ],
+            [
+              606.2098388671875,
+              671.7988891601562
+            ],
+            [
+              608.0030517578125,
+              613.2442626953125
+            ],
+            [
+              649.544921875,
+              686.95068359375
+            ],
+            [
+              649.544921875,
+              686.95068359375
+            ],
+            [
+              713.131103515625,
+              611.64013671875
+            ],
+            [
+              779.197021484375,
+              590.9954833984375
+            ],
+            [
+              577.6888427734375,
+              582.5318603515625
+            ],
+            [
+              608.0030517578125,
+              613.2442626953125
+            ],
+            [
+              521.4002685546875,
+              501.6600036621094
+            ],
+            [
+              574.4991455078125,
+              631.9298095703125
+            ],
+            [
+              557.0520629882812,
+              602.9349975585938
+            ]
+          ]
+        }
+      ],
+      "supported_inliers": 15
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 420,
+      "seconds": 14.0,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 420,
+      "seconds": 14.0,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 420,
+      "seconds": 14.0,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 420,
+      "seconds": 14.0,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 420,
+      "seconds": 14.0,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 420,
+      "seconds": 14.0,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 420,
+      "seconds": 14.0,
+      "ratio_matches": 32,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 423,
+      "seconds": 14.1,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 423,
+      "seconds": 14.1,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 423,
+      "seconds": 14.1,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 423,
+      "seconds": 14.1,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 423,
+      "seconds": 14.1,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 423,
+      "seconds": 14.1,
+      "ratio_matches": 26,
+      "planes": [
+        {
+          "inliers": 9,
+          "source_area": 6265.48726920085,
+          "target_area_at1280": 12549.557618458057,
+          "median_residual_at1280": 0.37698614597320557,
+          "source_points": [
+            [
+              624.2671508789062,
+              348.3453674316406
+            ],
+            [
+              661.4214477539062,
+              219.9242401123047
+            ],
+            [
+              624.2671508789062,
+              348.3453674316406
+            ],
+            [
+              708.63818359375,
+              207.8184814453125
+            ],
+            [
+              708.63818359375,
+              207.8184814453125
+            ],
+            [
+              626.1488037109375,
+              258.2388916015625
+            ],
+            [
+              721.0947875976562,
+              174.81488037109375
+            ],
+            [
+              679.6350708007812,
+              204.23162841796875
+            ],
+            [
+              678.0909423828125,
+              179.96424865722656
+            ]
+          ],
+          "target_points_at1920": [
+            [
+              866.0689086914062,
+              316.66741943359375
+            ],
+            [
+              588.3004150390625,
+              278.15301513671875
+            ],
+            [
+              866.0689086914062,
+              316.66741943359375
+            ],
+            [
+              542.45703125,
+              178.1688232421875
+            ],
+            [
+              542.45703125,
+              178.1688232421875
+            ],
+            [
+              680.76220703125,
+              339.2119140625
+            ],
+            [
+              468.2601318359375,
+              161.88645935058594
+            ],
+            [
+              544.6408081054688,
+              243.04327392578125
+            ],
+            [
+              499.9647216796875,
+              253.3571319580078
+            ]
+          ]
+        }
+      ],
+      "supported_inliers": 9
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 423,
+      "seconds": 14.1,
+      "ratio_matches": 25,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 423,
+      "seconds": 14.1,
+      "ratio_matches": 22,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 423,
+      "seconds": 14.1,
+      "ratio_matches": 25,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 423,
+      "seconds": 14.1,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 423,
+      "seconds": 14.1,
+      "ratio_matches": 36,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 426,
+      "seconds": 14.2,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 426,
+      "seconds": 14.2,
+      "ratio_matches": 25,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 426,
+      "seconds": 14.2,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 426,
+      "seconds": 14.2,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 426,
+      "seconds": 14.2,
+      "ratio_matches": 22,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 426,
+      "seconds": 14.2,
+      "ratio_matches": 46,
+      "planes": [
+        {
+          "inliers": 31,
+          "source_area": 27168.279362300877,
+          "target_area_at1280": 18048.756518660695,
+          "median_residual_at1280": 0.518287181854248,
+          "source_points": [
+            [
+              696.6885986328125,
+              217.15362548828125
+            ],
+            [
+              626.1488037109375,
+              258.2388916015625
+            ],
+            [
+              627.5419311523438,
+              323.55743408203125
+            ],
+            [
+              726.7612915039062,
+              215.4263153076172
+            ],
+            [
+              673.4481201171875,
+              182.6381378173828
+            ],
+            [
+              684.9367065429688,
+              212.77041625976562
+            ],
+            [
+              708.63818359375,
+              207.8184814453125
+            ],
+            [
+              684.9132080078125,
+              219.28598022460938
+            ],
+            [
+              669.0608520507812,
+              354.02716064453125
+            ],
+            [
+              631.90576171875,
+              255.77078247070312
+            ],
+            [
+              624.2671508789062,
+              348.3453674316406
+            ],
+            [
+              698.009033203125,
+              205.69627380371094
+            ],
+            [
+              624.2671508789062,
+              348.3453674316406
+            ],
+            [
+              678.0909423828125,
+              179.96424865722656
+            ],
+            [
+              574.44580078125,
+              331.728271484375
+            ],
+            [
+              698.009033203125,
+              205.69627380371094
+            ],
+            [
+              702.4314575195312,
+              362.99603271484375
+            ],
+            [
+              718.8059692382812,
+              167.0520782470703
+            ],
+            [
+              672.1864624023438,
+              202.8365020751953
+            ],
+            [
+              606.3692626953125,
+              446.50128173828125
+            ],
+            [
+              665.8799438476562,
+              180.92251586914062
+            ],
+            [
+              700.1536865234375,
+              183.0844268798828
+            ],
+            [
+              695.2744140625,
+              189.27432250976562
+            ],
+            [
+              593.8284912109375,
+              324.8055419921875
+            ],
+            [
+              590.5138549804688,
+              343.6814270019531
+            ],
+            [
+              731.1116333007812,
+              177.48634338378906
+            ],
+            [
+              744.8131713867188,
+              242.1283416748047
+            ],
+            [
+              683.2814331054688,
+              185.04251098632812
+            ],
+            [
+              685.7962646484375,
+              161.3558807373047
+            ],
+            [
+              745.3455810546875,
+              200.48582458496094
+            ],
+            [
+              691.568115234375,
+              205.58697509765625
+            ]
+          ],
+          "target_points_at1920": [
+            [
+              431.24786376953125,
+              325.53594970703125
+            ],
+            [
+              494.4062805175781,
+              409.23297119140625
+            ],
+            [
+              570.0863037109375,
+              401.1845397949219
+            ],
+            [
+              422.31390380859375,
+              288.50482177734375
+            ],
+            [
+              398.0228271484375,
+              359.1350402832031
+            ],
+            [
+              428.9796142578125,
+              342.2942810058594
+            ],
+            [
+              418.0972595214844,
+              313.08807373046875
+            ],
+            [
+              436.69329833984375,
+              338.5129699707031
+            ],
+            [
+              596.9507446289062,
+              343.3786315917969
+            ],
+            [
+              489.47125244140625,
+              403.6009521484375
+            ],
+            [
+              599.8155517578125,
+              401.2900390625
+            ],
+            [
+              417.51336669921875,
+              326.1384582519531
+            ],
+            [
+              599.8155517578125,
+              401.2900390625
+            ],
+            [
+              393.8724365234375,
+              353.60955810546875
+            ],
+            [
+              589.8890380859375,
+              467.0150146484375
+            ],
+            [
+              417.51336669921875,
+              326.1384582519531
+            ],
+            [
+              600.820068359375,
+              303.5547180175781
+            ],
+            [
+              368.8785400390625,
+              304.683837890625
+            ],
+            [
+              420.0249938964844,
+              358.89288330078125
+            ],
+            [
+              720.590576171875,
+              415.1668701171875
+            ],
+            [
+              397.84417724609375,
+              369.14105224609375
+            ],
+            [
+              391.2354736328125,
+              326.0624694824219
+            ],
+            [
+              399.04095458984375,
+              331.2467041015625
+            ],
+            [
+              576.319091796875,
+              443.42437744140625
+            ],
+            [
+              602.5192260742188,
+              442.1423034667969
+            ],
+            [
+              377.6795654296875,
+              288.19281005859375
+            ],
+            [
+              449.3857421875,
+              261.50518798828125
+            ],
+            [
+              397.0044250488281,
+              347.19610595703125
+            ],
+            [
+              370.831787109375,
+              345.91693115234375
+            ],
+            [
+              398.7359619140625,
+              265.89471435546875
+            ],
+            [
+              417.0625305175781,
+              335.8970947265625
+            ]
+          ]
+        }
+      ],
+      "supported_inliers": 31
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 426,
+      "seconds": 14.2,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 426,
+      "seconds": 14.2,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 426,
+      "seconds": 14.2,
+      "ratio_matches": 27,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 426,
+      "seconds": 14.2,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 426,
+      "seconds": 14.2,
+      "ratio_matches": 21,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 429,
+      "seconds": 14.3,
+      "ratio_matches": 29,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 429,
+      "seconds": 14.3,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 429,
+      "seconds": 14.3,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 429,
+      "seconds": 14.3,
+      "ratio_matches": 22,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 429,
+      "seconds": 14.3,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 429,
+      "seconds": 14.3,
+      "ratio_matches": 28,
+      "planes": [
+        {
+          "inliers": 9,
+          "source_area": 6132.933032867964,
+          "target_area_at1280": 1404.0207256292924,
+          "median_residual_at1280": 0.2776704728603363,
+          "source_points": [
+            [
+              627.5419311523438,
+              323.55743408203125
+            ],
+            [
+              679.6350708007812,
+              204.23162841796875
+            ],
+            [
+              626.1488037109375,
+              258.2388916015625
+            ],
+            [
+              624.2671508789062,
+              348.3453674316406
+            ],
+            [
+              624.2671508789062,
+              348.3453674316406
+            ],
+            [
+              696.6885986328125,
+              217.15362548828125
+            ],
+            [
+              726.7612915039062,
+              215.4263153076172
+            ],
+            [
+              698.009033203125,
+              205.69627380371094
+            ],
+            [
+              698.009033203125,
+              205.69627380371094
+            ]
+          ],
+          "target_points_at1920": [
+            [
+              522.5261840820312,
+              460.78253173828125
+            ],
+            [
+              437.96917724609375,
+              423.3263854980469
+            ],
+            [
+              478.1842041015625,
+              463.9443359375
+            ],
+            [
+              539.4281005859375,
+              464.05523681640625
+            ],
+            [
+              539.4281005859375,
+              464.05523681640625
+            ],
+            [
+              445.506103515625,
+              409.87408447265625
+            ],
+            [
+              441.00482177734375,
+              387.06591796875
+            ],
+            [
+              438.2344665527344,
+              409.49652099609375
+            ],
+            [
+              438.2344665527344,
+              409.49652099609375
+            ]
+          ]
+        }
+      ],
+      "supported_inliers": 9
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 429,
+      "seconds": 14.3,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 429,
+      "seconds": 14.3,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 429,
+      "seconds": 14.3,
+      "ratio_matches": 27,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 429,
+      "seconds": 14.3,
+      "ratio_matches": 6,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 429,
+      "seconds": 14.3,
+      "ratio_matches": 33,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 432,
+      "seconds": 14.4,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 432,
+      "seconds": 14.4,
+      "ratio_matches": 28,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 432,
+      "seconds": 14.4,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 432,
+      "seconds": 14.4,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 432,
+      "seconds": 14.4,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 432,
+      "seconds": 14.4,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 432,
+      "seconds": 14.4,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 432,
+      "seconds": 14.4,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 432,
+      "seconds": 14.4,
+      "ratio_matches": 26,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 432,
+      "seconds": 14.4,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 432,
+      "seconds": 14.4,
+      "ratio_matches": 27,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 435,
+      "seconds": 14.5,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 435,
+      "seconds": 14.5,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 435,
+      "seconds": 14.5,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 435,
+      "seconds": 14.5,
+      "ratio_matches": 6,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 435,
+      "seconds": 14.5,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 435,
+      "seconds": 14.5,
+      "ratio_matches": 21,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 435,
+      "seconds": 14.5,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 435,
+      "seconds": 14.5,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 435,
+      "seconds": 14.5,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 435,
+      "seconds": 14.5,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 435,
+      "seconds": 14.5,
+      "ratio_matches": 27,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 438,
+      "seconds": 14.6,
+      "ratio_matches": 21,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 438,
+      "seconds": 14.6,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 438,
+      "seconds": 14.6,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 438,
+      "seconds": 14.6,
+      "ratio_matches": 4,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 438,
+      "seconds": 14.6,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 438,
+      "seconds": 14.6,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 438,
+      "seconds": 14.6,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 438,
+      "seconds": 14.6,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 438,
+      "seconds": 14.6,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 438,
+      "seconds": 14.6,
+      "ratio_matches": 6,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 438,
+      "seconds": 14.6,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 441,
+      "seconds": 14.7,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 441,
+      "seconds": 14.7,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 441,
+      "seconds": 14.7,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 441,
+      "seconds": 14.7,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 441,
+      "seconds": 14.7,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 441,
+      "seconds": 14.7,
+      "ratio_matches": 8,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 441,
+      "seconds": 14.7,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 441,
+      "seconds": 14.7,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 441,
+      "seconds": 14.7,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 441,
+      "seconds": 14.7,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 441,
+      "seconds": 14.7,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 444,
+      "seconds": 14.8,
+      "ratio_matches": 23,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 444,
+      "seconds": 14.8,
+      "ratio_matches": 28,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 444,
+      "seconds": 14.8,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 444,
+      "seconds": 14.8,
+      "ratio_matches": 6,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 444,
+      "seconds": 14.8,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 444,
+      "seconds": 14.8,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 444,
+      "seconds": 14.8,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 444,
+      "seconds": 14.8,
+      "ratio_matches": 26,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 444,
+      "seconds": 14.8,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 444,
+      "seconds": 14.8,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 444,
+      "seconds": 14.8,
+      "ratio_matches": 26,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 447,
+      "seconds": 14.9,
+      "ratio_matches": 22,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 447,
+      "seconds": 14.9,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 447,
+      "seconds": 14.9,
+      "ratio_matches": 4,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 447,
+      "seconds": 14.9,
+      "ratio_matches": 7,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 447,
+      "seconds": 14.9,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 447,
+      "seconds": 14.9,
+      "ratio_matches": 13,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 447,
+      "seconds": 14.9,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 447,
+      "seconds": 14.9,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 447,
+      "seconds": 14.9,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 447,
+      "seconds": 14.9,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 447,
+      "seconds": 14.9,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 450,
+      "seconds": 15.0,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 450,
+      "seconds": 15.0,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 450,
+      "seconds": 15.0,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 450,
+      "seconds": 15.0,
+      "ratio_matches": 11,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 450,
+      "seconds": 15.0,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 450,
+      "seconds": 15.0,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 450,
+      "seconds": 15.0,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 450,
+      "seconds": 15.0,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 450,
+      "seconds": 15.0,
+      "ratio_matches": 16,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 450,
+      "seconds": 15.0,
+      "ratio_matches": 9,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 450,
+      "seconds": 15.0,
+      "ratio_matches": 27,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 453,
+      "seconds": 15.1,
+      "ratio_matches": 20,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 453,
+      "seconds": 15.1,
+      "ratio_matches": 22,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 453,
+      "seconds": 15.1,
+      "ratio_matches": 17,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 453,
+      "seconds": 15.1,
+      "ratio_matches": 12,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 453,
+      "seconds": 15.1,
+      "ratio_matches": 19,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 453,
+      "seconds": 15.1,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 453,
+      "seconds": 15.1,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 453,
+      "seconds": 15.1,
+      "ratio_matches": 30,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 453,
+      "seconds": 15.1,
+      "ratio_matches": 22,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 453,
+      "seconds": 15.1,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 453,
+      "seconds": 15.1,
+      "ratio_matches": 24,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048979.jpg",
+      "frame": 456,
+      "seconds": 15.2,
+      "ratio_matches": 15,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048986.jpg",
+      "frame": 456,
+      "seconds": 15.2,
+      "ratio_matches": 22,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "1-1000048988.jpg",
+      "frame": 456,
+      "seconds": 15.2,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048977.jpg",
+      "frame": 456,
+      "seconds": 15.2,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048981.jpg",
+      "frame": 456,
+      "seconds": 15.2,
+      "ratio_matches": 14,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "2-1000048987.jpg",
+      "frame": 456,
+      "seconds": 15.2,
+      "ratio_matches": 18,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048978.jpg",
+      "frame": 456,
+      "seconds": 15.2,
+      "ratio_matches": 25,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "3-1000048982.jpg",
+      "frame": 456,
+      "seconds": 15.2,
+      "ratio_matches": 30,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048983.jpg",
+      "frame": 456,
+      "seconds": 15.2,
+      "ratio_matches": 25,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "4-1000048984.jpg",
+      "frame": 456,
+      "seconds": 15.2,
+      "ratio_matches": 10,
+      "planes": [],
+      "supported_inliers": 0
+    },
+    {
+      "file": "5-1000048985.jpg",
+      "frame": 456,
+      "seconds": 15.2,
+      "ratio_matches": 32,
+      "planes": [],
+      "supported_inliers": 0
+    }
+  ]
+}

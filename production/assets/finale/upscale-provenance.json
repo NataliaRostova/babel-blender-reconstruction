@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "purpose": "User-requested local waifu2x 2x enlargement before rendering; native aspect ratios are preserved",
+  "limitations": "Neural enlargement preserves illustration layout but does not recover ground-truth missing detail. Original files remain unchanged.",
+  "assets": [
+    {
+      "source_name": "background-repaired-v2.png",
+      "source": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\finale\\background-repaired-v2.png",
+      "source_sha256": "d18f7bb24b3cf2fd7bcfbfa3d3aa4eb23a42ed1ef75875c4d234e9e33a954b3a",
+      "source_dimensions": [
+        1672,
+        941
+      ],
+      "output": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\finale\\background-repaired-v2-2x.png",
+      "output_sha256": "946f0f27572675f12cb2f9d95d50989729e4f89ad5f6603051d411f889cf07e1",
+      "output_dimensions": [
+        3344,
+        1882
+      ],
+      "runtime": {
+        "executable": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "executable_sha256": "7ef2efc4c54e1a963046b3a9b0aee6bca5b1487a7c907373035a10f4187a733d",
+        "model_directory": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "model_files": [
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.bin",
+            "sha256": "5329a9375c9cfb64a60a2903fd8ae6e2851d9b069556bf025dbab9d0216fb27c"
+          },
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.param",
+            "sha256": "9b06073e039ca93d5bd79f6bb42016cd98d5bdefa0e9761df6b22b844c39965f"
+          }
+        ],
+        "noise": 0,
+        "scale": 2,
+        "tile": 256,
+        "gpu": 0,
+        "threads": "1:1:1",
+        "tta": false,
+        "format": "png"
+      },
+      "command": [
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "-i",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\finale\\background-repaired-v2.png",
+        "-o",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\finale\\background-repaired-v2-2x.png",
+        "-n",
+        "0",
+        "-s",
+        "2",
+        "-t",
+        "256",
+        "-m",
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "-g",
+        "0",
+        "-j",
+        "1:1:1",
+        "-f",
+        "png"
+      ],
+      "source_kind": "ai-derived",
+      "source_alpha": {
+        "present": false
+      },
+      "output_alpha": {
+        "present": false
+      },
+      "source_provenance": "OpenAI image generation derivative supplied by the parent production step; see assets/generated-provenance.json",
+      "seconds": 3.482,
+      "completed_utc": "2026-10-22T11:11:01.660077+00:00"
+    }
+  ]
+}

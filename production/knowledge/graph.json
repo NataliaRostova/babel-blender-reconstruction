@@ -1,0 +1,1507 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {
+    "version": 9,
+    "date": "2026-10-21",
+    "updated_on": "2026-10-26",
+    "path_base": "production directory",
+    "current_visual_status": "V3.2 finale revision reviewed: wider physical gaps and optical rims, no observed oval at483–488 or black near-lens fragment at550. Technical checks passed; other visual differences remain."
+  },
+  "nodes": [
+    {
+      "id": "reference",
+      "type": "source",
+      "path": "assets/reference/EXAMPLE.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "frames": 595
+    },
+    {
+      "id": "authorization",
+      "type": "user_decision",
+      "status": "accepted",
+      "text": "Production authorized. Overall fidelity prioritized; individual tunnel fragments may differ."
+    },
+    {
+      "id": "motion_model",
+      "type": "adopted_model",
+      "status": "accepted",
+      "camera_position": [
+        0,
+        0,
+        0
+      ],
+      "depth_axis": "+Y",
+      "tunnel_translation": "-Y",
+      "tunnel_roll": "negative Y, initially screen CCW",
+      "camera_yaw": "positive Z, overhead CCW, forward to side to backward",
+      "not_original_authoring_data": true
+    },
+    {
+      "id": "cadence",
+      "type": "measurement",
+      "evidence": "docs/reference-analysis/cadence_analysis.json",
+      "mapping": "unique_frame=(5*reference_frame+3)//6",
+      "unique_frames": 496,
+      "source_fps_status": "25fps inferred"
+    },
+    {
+      "id": "opening",
+      "type": "shot",
+      "reference_frames": [
+        0,
+        144
+      ],
+      "method": "hybrid layered photographic composition: imagegen reference-derived crystal background and transparent flower; native 3D alternate retained disabled; independently animated camera, titles and foreground petals",
+      "source_layers": "Generated raster derivatives, not recovered original source layers or models"
+    },
+    {
+      "id": "hero",
+      "type": "shot",
+      "reference_frames": [
+        145,
+        252
+      ],
+      "method": "source CG shared UV, editable text, radial fracture"
+    },
+    {
+      "id": "tunnel",
+      "type": "shot",
+      "reference_frames": [
+        253,
+        464
+      ],
+      "method": "rectangular ribs, three independent global motion controls, seeded local shards"
+    },
+    {
+      "id": "finale",
+      "type": "shot",
+      "reference_frames": [
+        465,
+        594
+      ],
+      "method": "flattened inpainted reference background; separate title, foreground character, reflection, chronology, cracks, particles and assembly shards",
+      "source_layers": "Original illustration layers unavailable; imagegen derivative and source-projected cutouts have disclosed raster limits"
+    },
+    {
+      "id": "runtime",
+      "type": "validation",
+      "status": "passed",
+      "evidence": "qa/runtime.json",
+      "scope": "EEVEE render, save and reopen; not artistic acceptance"
+    },
+    {
+      "id": "visual_qa",
+      "type": "validation",
+      "status": "reviewed_with_documented_differences",
+      "method": "keyframe comparison, normal-speed playback, native Blender computer use",
+      "evidence": [
+        "qa/acceptance.md",
+        "qa/browser-qa.json",
+        "qa/comparison.png"
+      ],
+      "historical_record": true,
+      "superseded_by": "user-rework-v2",
+      "current_applicability": "V1 execution history only; user rejected visual adequacy. Not a V2 pass."
+    },
+    {
+      "id": "1-1000048979",
+      "type": "asset",
+      "path": "assets/cg/1-1000048979.jpg",
+      "sha256": "8404c456f5a46d95ea30a7b63079b779df1bc586de5e677762cd5c7f4b2775cc",
+      "origin": "user supplied",
+      "editable_content": "flattened illustration; geometry and animation editable"
+    },
+    {
+      "id": "1-1000048986",
+      "type": "asset",
+      "path": "assets/cg/1-1000048986.jpg",
+      "sha256": "3ea5bb72df99fa0a7d4c52f7a329f29dc2a9156c962396849fd0c7f13326e94c",
+      "origin": "user supplied",
+      "editable_content": "flattened illustration; geometry and animation editable"
+    },
+    {
+      "id": "1-1000048988",
+      "type": "asset",
+      "path": "assets/cg/1-1000048988.jpg",
+      "sha256": "ca6573e996edd9c090c5f47d26206267cab52b06a74ed3409aaef92dc3ea9805",
+      "origin": "user supplied",
+      "editable_content": "flattened illustration; geometry and animation editable"
+    },
+    {
+      "id": "2-1000048977",
+      "type": "asset",
+      "path": "assets/cg/2-1000048977.jpg",
+      "sha256": "a9d3a9bdfb7a14992dc967bffb9e9f1fdfc2f39188d87d59a826ef5eb5159a10",
+      "origin": "user supplied",
+      "editable_content": "flattened illustration; geometry and animation editable"
+    },
+    {
+      "id": "2-1000048981",
+      "type": "asset",
+      "path": "assets/cg/2-1000048981.jpg",
+      "sha256": "35853ae30c7d172780312fb687d71849f1742f6e241df7628adb47dafffbe34c",
+      "origin": "user supplied",
+      "editable_content": "flattened illustration; geometry and animation editable"
+    },
+    {
+      "id": "2-1000048987",
+      "type": "asset",
+      "path": "assets/cg/2-1000048987.jpg",
+      "sha256": "e6be6edfab5df6c817234826f6e8ea40469db2de49fb9d6422a7a3e33044b147",
+      "origin": "user supplied",
+      "editable_content": "flattened illustration; geometry and animation editable"
+    },
+    {
+      "id": "3-1000048978",
+      "type": "asset",
+      "path": "assets/cg/3-1000048978.jpg",
+      "sha256": "e3c998886f4b41b28a65f82daaca81563ffc5e7bd5724c5c1019fcc0b1a11251",
+      "origin": "user supplied",
+      "editable_content": "flattened illustration; geometry and animation editable"
+    },
+    {
+      "id": "3-1000048982",
+      "type": "asset",
+      "path": "assets/cg/3-1000048982.jpg",
+      "sha256": "cbde5b0aa216b1661a7b142739cfcd00e7eff5203adaf3f014063357dca2cade",
+      "origin": "user supplied",
+      "editable_content": "flattened illustration; geometry and animation editable"
+    },
+    {
+      "id": "4-1000048983",
+      "type": "asset",
+      "path": "assets/cg/4-1000048983.jpg",
+      "sha256": "60ff8e1bd7e194b5d77908bde58edd75d6dad9c7025a53549db48ab2d11fcdbb",
+      "origin": "user supplied",
+      "editable_content": "flattened illustration; geometry and animation editable"
+    },
+    {
+      "id": "4-1000048984",
+      "type": "asset",
+      "path": "assets/cg/4-1000048984.jpg",
+      "sha256": "6cc42a7c8437dcac23016804aa9f0a1a23b3d830a1d7e9effb3474069fc8384b",
+      "origin": "user supplied",
+      "editable_content": "flattened illustration; geometry and animation editable"
+    },
+    {
+      "id": "5-1000048985",
+      "type": "asset",
+      "path": "assets/cg/5-1000048985.jpg",
+      "sha256": "b7d077905199f91dbfa3b7f962ac4167abc119ee69997c6b129907eaf8645861",
+      "origin": "user supplied",
+      "editable_content": "flattened illustration; geometry and animation editable"
+    },
+    {
+      "id": "editable_project",
+      "type": "artifact",
+      "path": "BABEL_Reconstruction.blend",
+      "format": "native Blender project",
+      "evidence": "qa/project-audit.json"
+    },
+    {
+      "id": "generated_provenance",
+      "type": "provenance",
+      "path": "assets/generated-provenance.json",
+      "scope": "Three built-in imagegen derivatives; source and output hashes; raster editability limits"
+    },
+    {
+      "id": "control_travel",
+      "type": "scene_control",
+      "object_name": "CTRL_01 • 隧道轴向位移 −Y",
+      "axis": "location Y",
+      "direction": "negative Y",
+      "native_keyframes": true,
+      "evidence": "qa/project-audit.json"
+    },
+    {
+      "id": "control_roll",
+      "type": "scene_control",
+      "object_name": "CTRL_02 • 隧道逆时针滚转 Y",
+      "axis": "rotation Y",
+      "direction": "negative Y; initially screen counterclockwise",
+      "native_keyframes": true,
+      "evidence": "qa/project-audit.json"
+    },
+    {
+      "id": "control_yaw",
+      "type": "scene_control",
+      "object_name": "CTRL_03 • 相机水平转向 Z",
+      "axis": "rotation Z",
+      "direction": "positive Z; overhead counterclockwise",
+      "native_keyframes": true,
+      "evidence": "qa/project-audit.json"
+    },
+    {
+      "id": "finale-background-inpaint-v1",
+      "type": "derived_asset",
+      "path": "assets/finale/background-inpaint-v1.png",
+      "sha256": "6b2d74f54821db36bd904f868210f10931c14cc09c5fb90005679d775eb748d7",
+      "source_image": "assets/finale/reference-static-plate.png",
+      "reference_frame_zero_based": 510,
+      "generator": "Built-in image_gen.imagegen",
+      "original_source_layers_recovered": false,
+      "editable_content": "Background image replacement, object transforms, assembly shards and composition remain editable. Foreground figure, logo, reflection, chronology and cracks are separate scene objects.",
+      "limits": "The character montage is flattened, generated inpainting may alter local artwork, and this is not a recovered original illustration layer or PSD. A background standing silhouette remains in the generated plate.",
+      "evidence": "assets/generated-provenance.json"
+    },
+    {
+      "id": "opening-crystal-background-v1",
+      "type": "derived_asset",
+      "path": "assets/opening/crystal-background-v1.png",
+      "sha256": "d8f4ea4c0343c6f6ccc0c213e3d04c025460663f60a9a66da006e25b3f98da55",
+      "source_image": "../analysis/frames/0096.jpg",
+      "reference_frame_zero_based": 96,
+      "generator": "Built-in image_gen.imagegen",
+      "original_source_layers_recovered": false,
+      "editable_content": "Image layer position, scale, depth, brightness, camera movement and replacement texture remain editable. Flower and titles are separate layers.",
+      "limits": "Crystal appearance is a flattened reference-derived image, not recovered three-dimensional crystal geometry. Perspective changes are limited to the layered composition.",
+      "evidence": "assets/generated-provenance.json"
+    },
+    {
+      "id": "opening-white-flower-cutout-v1",
+      "type": "derived_asset",
+      "path": "assets/opening/white-flower-cutout-v1.png",
+      "sha256": "0185346c783a51154a1d31cf47abe03781b2d77ab82f506b00462fb8fb6a3fe7",
+      "source_image": "../analysis/frames/0096.jpg",
+      "reference_frame_zero_based": 96,
+      "generator": "Built-in image_gen.imagegen",
+      "original_source_layers_recovered": false,
+      "editable_content": "Independent transparent image plane, position, depth, scale, sway, opacity and texture replacement remain editable.",
+      "limits": "This is a generated raster cutout, not the original source alpha layer or a 3D flower model. Shape and edge details can differ from the reference.",
+      "evidence": "assets/generated-provenance.json"
+    },
+    {
+      "id": "project_audit",
+      "type": "validation",
+      "status": "passed",
+      "evidence": "qa/project-audit.json",
+      "checks": {
+        "resolution_1080p": true,
+        "timeline_25fps_496": true,
+        "all_images_packed": true,
+        "fonts_packed": true,
+        "sound_packed": true,
+        "three_animated_native_controls": true,
+        "no_frame_handlers": true,
+        "finite_control_transforms": true
+      },
+      "packed_image_count": 17,
+      "scope": "1080p project settings, 25fps/496 timeline, packed assets, native controls and finite transforms; not artistic acceptance"
+    },
+    {
+      "id": "ui_edit_persistence",
+      "type": "validation",
+      "status": "passed",
+      "evidence": "qa/project-audit.json",
+      "test_copy": "UI_edit_test_native.blend",
+      "frame": 261,
+      "original_yaw_degrees": 0.0,
+      "saved_yaw_degrees": 9.99999970909292,
+      "persisted": true,
+      "native_ui_reopen_observation": "Parent agent reported reloading the saved copy in Blender UI and observing 10 degrees.",
+      "scope": "One meaningful native UI edit of camera yaw at frame 261, saving a separate copy and reopening; not validation of every editable parameter or artistic acceptance"
+    },
+    {
+      "id": "final_video",
+      "type": "deliverable",
+      "path": "deliverables/BABEL_1080p.mp4",
+      "sha256": "7fc9096416052e2a2f7fe1025be2bef22f9ba0b58b4195f52fd4ab515ac5fe61",
+      "technical_validation": "qa/video-audit.json"
+    },
+    {
+      "id": "user-rework-v2",
+      "type": "user_decision",
+      "status": "authorized_in_progress",
+      "date": "2026-10-22",
+      "text": "User identified ten substantial V1 visual issues, clarified that tunnel debris are numerous small volumetric CG glass shards, and authorized rework. V1 technical checks do not establish visual acceptance.",
+      "evidence": "docs/rework-v2.md"
+    },
+    {
+      "id": "v2-opening-constraints",
+      "type": "constraint",
+      "status": "pending_visual_acceptance",
+      "requirements": [
+        "Opening camera approaches the layered scene",
+        "Clustered curved white petals persist through reference frames 140-170",
+        "Hero image and text fracture together along irregular reference-interpreted topology"
+      ]
+    },
+    {
+      "id": "v2-tunnel-constraints",
+      "type": "constraint",
+      "status": "pending_visual_acceptance",
+      "requirements": [
+        "Near-square cross-section without stretching to fit CG",
+        "Many small non-coplanar CG shards with shared source UVs",
+        "True closed glass geometry with thickness, side faces and bevels",
+        "Angle-dependent physical reflection with readable image layer",
+        "Independent camera shake and abundant image-bearing micro debris"
+      ],
+      "implementation_targets": {
+        "shards_per_CG": 144,
+        "not_measured_original_count": true
+      }
+    },
+    {
+      "id": "v2-finale-constraints",
+      "type": "constraint",
+      "status": "pending_visual_acceptance",
+      "requirements": [
+        "Correct female character white hair; do not invent clothing over hair",
+        "One topology for flying shards, assembly and persistent seams",
+        "Actual missing central glass area, not a white decal",
+        "Death significance is a user-provided story constraint",
+        "View-dependent glass highlights and timed assembly illumination"
+      ]
+    },
+    {
+      "id": "v2-upscaled-assets",
+      "type": "derived_assets",
+      "status": "preprocessing_verified",
+      "evidence": [
+        "assets/cg-2k/provenance.json",
+        "assets/opening/upscale-provenance.json",
+        "assets/finale/upscale-provenance.json",
+        "qa/upscale-audit.json"
+      ],
+      "method": "User-installed waifu2x ncnn Vulkan, cunet noise0 scale2; original source files preserved",
+      "CG_resolution": [
+        2560,
+        1440
+      ],
+      "count": 14,
+      "scope": "Image enlargement and file/alpha validation only; does not prove final render fidelity"
+    },
+    {
+      "id": "v2-structural-audit",
+      "type": "validation",
+      "status": "structural_pass",
+      "script": "scripts/validate_rework_v2.py",
+      "expected_evidence": "qa/rework-v2-audit.json",
+      "scope": "Read-only actual mesh geometry, UV coverage, ray-tested impact opening, native animation, effective shader connection and packed assets. Does not establish visual acceptance. Rerun after every rebuild.",
+      "last_checked_source_sha256": "e58d753041e322af5de9b44c73e6d64709546040c3f96c72e2e49118cceaed18",
+      "evidence": "qa/rework-v2-audit.json"
+    },
+    {
+      "id": "v2-visual-acceptance",
+      "type": "validation",
+      "status": "reviewed_with_known_differences",
+      "review_page": "qa/review-v2.html",
+      "requirements": [
+        "Actual new video playback and dense transition-frame review",
+        "New Blender UI edit, save and reopen",
+        "Professional report of remaining visual differences"
+      ],
+      "may_not_reuse_V1_acceptance": true,
+      "report": "qa/acceptance-v2.md",
+      "browser_evidence": "qa/browser-v2.json",
+      "user_accepted": false,
+      "pixel_level_match": false
+    },
+    {
+      "id": "v2-project",
+      "type": "artifact",
+      "status": "editable_revision_delivered",
+      "path": "BABEL_Reconstruction_v2_delivery.blend",
+      "sha256": "e58d753041e322af5de9b44c73e6d64709546040c3f96c72e2e49118cceaed18"
+    },
+    {
+      "id": "v2-video",
+      "type": "deliverable",
+      "status": "encoded_technical_checks_passed",
+      "target_resolution": [
+        2560,
+        1440
+      ],
+      "target_fps": 30,
+      "target_frames": 595,
+      "path": "deliverables/BABEL_v2_1440p.mp4",
+      "sha256": "0cceedd656a8ad6c9fd060c34ad7861ccad64511a13a45b22f772b5bca8ba4b7"
+    },
+    {
+      "id": "v2-user-issue-01-opening-push-in",
+      "type": "user_constraint",
+      "issue_number": 1,
+      "status": "pending_visual_acceptance",
+      "requirement": "Opening approaches the scene at fixed focal length; validate camera forward motion, target distance, crop, focus and original frames 0-139.",
+      "evidence": "docs/rework-v2.md",
+      "source": "Direct user feedback and approved rework discussion"
+    },
+    {
+      "id": "v2-user-issue-02-clustered-white-petals",
+      "type": "user_constraint",
+      "issue_number": 2,
+      "status": "pending_visual_acceptance",
+      "requirement": "Use curved thin-shell clustered white petals with staggered depth and timing through original frames 140-170; no single mass of large flat blocks.",
+      "evidence": "docs/rework-v2.md",
+      "source": "Direct user feedback and approved rework discussion"
+    },
+    {
+      "id": "v2-user-issue-03-irregular-hero-fracture",
+      "type": "user_constraint",
+      "issue_number": 3,
+      "status": "pending_visual_acceptance",
+      "requirement": "Irregular impact fracture with branches and nonuniform density; image and editable text share the same fracture UV topology. Radial cracks are not inherently unphysical.",
+      "evidence": "docs/rework-v2.md",
+      "source": "Direct user feedback and approved rework discussion"
+    },
+    {
+      "id": "v2-user-issue-04-near-square-tunnel",
+      "type": "user_constraint",
+      "issue_number": 4,
+      "status": "pending_visual_acceptance",
+      "requirement": "Near-square tunnel cross-section established independently of CG aspect ratio; actual perspective and silhouette require visual comparison.",
+      "evidence": "docs/rework-v2.md",
+      "source": "Direct user feedback and approved rework discussion"
+    },
+    {
+      "id": "v2-user-issue-05-many-small-depth-scattered-CG",
+      "type": "user_constraint",
+      "issue_number": 5,
+      "status": "pending_visual_acceptance",
+      "requirement": "Each CG has many smaller shards spread over real spatial depth with independent tilts and motion; preserve some image readability and avoid a planar card.",
+      "evidence": "docs/rework-v2.md",
+      "source": "Direct user feedback and approved rework discussion"
+    },
+    {
+      "id": "v2-user-issue-06-shake-and-debris",
+      "type": "user_constraint",
+      "issue_number": 6,
+      "status": "pending_visual_acceptance",
+      "requirement": "Native independent camera shake layered on accepted base yaw/roll/travel, with moving near/mid/far debris and continuous parallax.",
+      "evidence": "docs/rework-v2.md",
+      "source": "Direct user feedback and approved rework discussion"
+    },
+    {
+      "id": "v2-user-issue-07-waifu2x-2k",
+      "type": "user_constraint",
+      "issue_number": 7,
+      "status": "pending_visual_acceptance",
+      "requirement": "Preserve original source assets, use local waifu2x derivatives and render native 2560x1440. Enlarging pixels does not recover missing authentic detail.",
+      "evidence": "docs/rework-v2.md",
+      "source": "Direct user feedback and approved rework discussion"
+    },
+    {
+      "id": "v2-user-issue-08-finale-reflection-transition",
+      "type": "user_constraint",
+      "issue_number": 8,
+      "status": "pending_visual_acceptance",
+      "requirement": "View-dependent glass highlights with timed area-light and bloom response soften assembly; compare original frames 450-480 continuously.",
+      "evidence": "docs/rework-v2.md",
+      "source": "Direct user feedback and approved rework discussion"
+    },
+    {
+      "id": "v2-user-issue-09-female-white-hair",
+      "type": "user_constraint",
+      "issue_number": 9,
+      "status": "pending_visual_acceptance",
+      "requirement": "The large foreground figure is female; previous invented clothing overwrote white hair. Correct locally, preserve anatomy and original painting intent, disclose generated derivative limits.",
+      "evidence": "docs/rework-v2.md",
+      "source": "Direct user feedback and approved rework discussion"
+    },
+    {
+      "id": "v2-user-issue-10-same-shards-and-death-hole",
+      "type": "user_constraint",
+      "issue_number": 10,
+      "status": "pending_visual_acceptance",
+      "requirement": "One fracture topology persists from flight to assembly to final seams; actual missing central glass remains. Its death meaning is a user-provided story constraint, not inferred proof from the image.",
+      "evidence": "docs/rework-v2.md",
+      "source": "Direct user feedback and approved rework discussion"
+    },
+    {
+      "id": "v2-tunnel-glass-supplement",
+      "type": "user_constraint",
+      "status": "pending_visual_acceptance",
+      "requirements": [
+        "Abundant tiny debris are CG image fragments, not generic white particles.",
+        "Closed three-dimensional shards have thickness, broken sides and bevels.",
+        "Each CG occupies multiple depths with local rotations and varied small sizes.",
+        "Angle-dependent dielectric reflection follows real surface/light/view relationships."
+      ],
+      "implementation_boundary": "Keyframed motion is deterministic editable choreography, not a rigid-body or stress-fracture simulation.",
+      "evidence": "docs/rework-v2.md"
+    },
+    {
+      "id": "v2-structural-audit-initial-d74c18d85326",
+      "type": "validation_history",
+      "date": "2026-10-23",
+      "status": "structural_fail",
+      "source_sha256": "d74c18d853268210dd0f532a92843d0be43a364da944e3e79d553dcdc0baf77c",
+      "script_sha256": "457f00018843063ec321a321df2e98ca893ccccc6fde1675a3b945723480d2ac",
+      "failed_checks": [
+        "CG_closed_thick_bevelled_UV_solids",
+        "980_volumetric_image_micro_shards"
+      ],
+      "finding": "Tunnel shard and micro-debris side faces have inconsistent winding relative to front/back faces. Rebuild and rerun required.",
+      "visual_acceptance": "pending",
+      "evidence_note": "Immutable initial-run snapshot. The current report must match the current blend hash.",
+      "evidence": "qa/rework-v2-audit-initial-d74c18d85326.json"
+    },
+    {
+      "id": "v2-portability",
+      "type": "validation",
+      "path": "qa/portability-v2.json",
+      "status": "passed_same_machine_relocation"
+    },
+    {
+      "id": "v2-delivery-version",
+      "type": "validation",
+      "path": "qa/delivery-version-v2.json",
+      "status": "later_working_edits_preserved"
+    },
+    {
+      "id": "user-rework-v3",
+      "type": "user_decision",
+      "status": "authorized",
+      "date": "2026-10-24",
+      "text": "User confirmed eight diagnosed defects and authorized continued production. Existing V2 remains preserved."
+    },
+    {
+      "id": "v3-reference-recheck",
+      "type": "observed_evidence",
+      "status": "reviewed",
+      "paths": [
+        "qa/v3-reference/reference-sequence-1.jpg",
+        "qa/v3-reference/reference-sequence-2.jpg",
+        "qa/v3-reference/reference-sequence-3.jpg"
+      ],
+      "reference_frame_convention": "zero based, 30fps",
+      "claim_limit": "Screen evidence only; no recovery of original world units, camera or simulation."
+    },
+    {
+      "id": "v3-continuity-audit",
+      "type": "validation_plan",
+      "status": "14_structural_checks_pass_not_visual_approval",
+      "script": "scripts/validate_v3_continuity.py",
+      "claim_limit": "Structural and projection diagnostics only; no visual acceptance.",
+      "path": "qa/v3-continuity-audit.json"
+    },
+    {
+      "id": "v3-requirement-longitudinal-stream",
+      "type": "acceptance_requirement",
+      "status": "required_not_verified",
+      "reference_frames": [
+        257,
+        450
+      ],
+      "text": "Spread each CG over depth, preserve readable plate hierarchy and match encounter timing.",
+      "specification": "docs/rework-v3.md",
+      "implementation": "implemented_in_v3",
+      "visual_status": "reviewed_with_differences_see_acceptance_v3"
+    },
+    {
+      "id": "v3-requirement-tunnel-haze",
+      "type": "acceptance_requirement",
+      "status": "required_not_verified",
+      "reference_frames": [
+        282,
+        456
+      ],
+      "text": "Local editable haze/scattering in the tunnel; do not hide image content with a full screen overlay.",
+      "specification": "docs/rework-v3.md",
+      "implementation": "implemented_in_v3",
+      "visual_status": "reviewed_with_differences_see_acceptance_v3"
+    },
+    {
+      "id": "v3-requirement-hero-motes",
+      "type": "acceptance_requirement",
+      "status": "required_not_verified",
+      "reference_frames": [
+        165,
+        243
+      ],
+      "text": "Independent animated white particles around the hero after the petal transition.",
+      "specification": "docs/rework-v3.md",
+      "implementation": "implemented_in_v3",
+      "visual_status": "reviewed_with_differences_see_acceptance_v3"
+    },
+    {
+      "id": "v3-requirement-hero-glass",
+      "type": "acceptance_requirement",
+      "status": "required_not_verified",
+      "reference_frames": [
+        243,
+        275
+      ],
+      "text": "Closed irregular glass with visible side facets and changing reflection; non-uniform release trajectories; red-stair proximity.",
+      "specification": "docs/rework-v3.md",
+      "implementation": "implemented_in_v3",
+      "visual_status": "reviewed_with_differences_see_acceptance_v3"
+    },
+    {
+      "id": "v3-requirement-natural-exit",
+      "type": "acceptance_requirement",
+      "status": "required_not_verified",
+      "reference_frames": [
+        282,
+        450
+      ],
+      "text": "No timed hiding of visible groups; continuous screen exit, especially frames 312 to 313.",
+      "specification": "docs/rework-v3.md",
+      "implementation": "implemented_in_v3",
+      "visual_status": "reviewed_with_differences_see_acceptance_v3"
+    },
+    {
+      "id": "v3-requirement-diamond-nearfield",
+      "type": "acceptance_requirement",
+      "status": "required_not_verified",
+      "reference_frames": [
+        444,
+        456
+      ],
+      "text": "Match diamond screen projection, continuing roll and near-lens image fragments.",
+      "specification": "docs/rework-v3.md",
+      "implementation": "implemented_in_v3",
+      "visual_status": "reviewed_with_differences_see_acceptance_v3"
+    },
+    {
+      "id": "v3-requirement-finale-continuity",
+      "type": "acceptance_requirement",
+      "status": "required_not_verified",
+      "reference_frames": [
+        420,
+        480
+      ],
+      "text": "Finale fragments pre-exist in the same tunnel space, tracked into assembly without a visible camera/environment cut.",
+      "specification": "docs/rework-v3.md",
+      "implementation": "implemented_in_v3",
+      "visual_status": "reviewed_with_differences_see_acceptance_v3"
+    },
+    {
+      "id": "v3-requirement-key-glass-quality",
+      "type": "acceptance_requirement",
+      "status": "required_not_verified",
+      "reference_frames": [
+        243,
+        480
+      ],
+      "text": "Opening fracture and final assembly require rendered visual acceptance, not just material or topology checks.",
+      "specification": "docs/rework-v3.md",
+      "implementation": "implemented_in_v3",
+      "visual_status": "reviewed_with_differences_see_acceptance_v3"
+    },
+    {
+      "id": "v3-final-project",
+      "type": "editable_project",
+      "path": "BABEL_Reconstruction_v3.blend",
+      "sha256": "338693632f2b00a849250dcb004536a7022311b8e3ab174ef13d4747928851f5"
+    },
+    {
+      "id": "v3-acceptance-report",
+      "type": "review",
+      "path": "qa/acceptance-v3.md",
+      "status": "visual_differences_disclosed"
+    },
+    {
+      "id": "v3-finale-timing-refinement",
+      "type": "change",
+      "path": "scripts/refine_finale_v3.py",
+      "evidence": "qa/finale-refinement-v3.json"
+    },
+    {
+      "id": "v3-portability",
+      "type": "validation",
+      "path": "qa/portability-v3.json",
+      "status": "same_machine_relocation_pass"
+    },
+    {
+      "id": "v3-browser-playback",
+      "type": "validation",
+      "path": "qa/browser-v3.json",
+      "status": "complete_playback_and_seek_pass"
+    },
+    {
+      "id": "v31-optical-refinement",
+      "type": "implementation",
+      "status": "applied",
+      "source": "BABEL_Reconstruction_v3.blend",
+      "scripts": [
+        "scripts/refine_hero_optics_v31.py",
+        "scripts/refine_finale_optics_v31.py"
+      ],
+      "reference_ranges": [
+        [
+          227,
+          263
+        ],
+        [
+          468,
+          550
+        ]
+      ],
+      "scope": "Physical bevel geometry, shared contour warp, grazing reflection and local finale decay; motion unchanged."
+    },
+    {
+      "id": "v31-final-project",
+      "type": "artifact",
+      "path": "BABEL_Reconstruction_v3_1.blend",
+      "sha256": "cd61e7ce48068aaf2232de9c9cd627e4a59145fb538943e0c776720dc0a60c22",
+      "status": "delivered_candidate_reviewed_with_differences"
+    },
+    {
+      "id": "v31-structural-audit",
+      "type": "evidence",
+      "path": "qa/v31-continuity-audit.json",
+      "status": "14_pass_visual_not_determined"
+    },
+    {
+      "id": "v31-edit-persistence",
+      "type": "evidence",
+      "path": "qa/edit-persistence-v31.json",
+      "status": "9_pass_background_only_not_GUI"
+    },
+    {
+      "id": "v31-visual-acceptance",
+      "type": "evidence",
+      "path": "qa/acceptance-v31.md",
+      "status": "reviewed_not_pixel_exact"
+    },
+    {
+      "id": "v31-video",
+      "type": "artifact",
+      "path": "deliverables/BABEL_v3_1_1440p.mp4",
+      "sha256": "9da4d4bea9c96d4bc2e2d5741bcd326da697c9811a092c76eececc040cbd2c23"
+    },
+    {
+      "id": "v31-browser-check",
+      "type": "evidence",
+      "path": "qa/browser-v31.json",
+      "status": "pass_with_reference_pause_within_one_frame"
+    },
+    {
+      "id": "v31-portability",
+      "type": "evidence",
+      "path": "qa/portability-v31.json",
+      "status": "same_machine_relocated_render_pass"
+    },
+    {
+      "id": "v31-render-provenance",
+      "type": "evidence",
+      "path": "qa/render-provenance-v31.json",
+      "status": "496_new_frames_same_source_resumed_after_378"
+    },
+    {
+      "id": "user-v32-finale-feedback",
+      "type": "user_requirement",
+      "reference_ranges": [
+        [
+          476,
+          594
+        ],
+        [
+          483,
+          488
+        ]
+      ],
+      "text": "Wider actual gaps after assembly, visible glass reflection, remove anomalous oval at frame 483."
+    },
+    {
+      "id": "v32-final-project",
+      "type": "artifact",
+      "path": "BABEL_Reconstruction_v3_2.blend",
+      "sha256": "695d16a3d76700ec028cae72319ead76f8ddbe3d2969b777d690c8a61841d3c8",
+      "status": "reviewed_with_disclosed_differences"
+    },
+    {
+      "id": "v32-ellipse-source",
+      "type": "observation",
+      "path": "qa/v32-ellipse-fixed/report.json",
+      "finding": "Mirror image of 36 wall DISK area lights; not a forgotten visible geometry object."
+    },
+    {
+      "id": "v32-prefix-proof",
+      "type": "evidence",
+      "path": "qa/prefix-v32.json",
+      "status": "pass_authored_render_inputs_equal_frames_1_350"
+    },
+    {
+      "id": "v32-finale-glass",
+      "type": "implementation",
+      "path": "scripts/refine_finale_glass_v32.py",
+      "scope": "Actual gaps, residual tilt/depth, wider optical chamfer, grazing lights and late near-lens micro-fragment clearance."
+    },
+    {
+      "id": "v32-acceptance",
+      "type": "evidence",
+      "path": "qa/acceptance-v32.md",
+      "status": "requested_local_fixes_reviewed"
+    },
+    {
+      "id": "v32-browser",
+      "type": "evidence",
+      "path": "qa/browser-v32.json",
+      "status": "playback_and_seeks_pass"
+    },
+    {
+      "id": "v32-video",
+      "type": "artifact",
+      "path": "deliverables/BABEL_v3_2_1440p.mp4",
+      "sha256": "a9d4498c91a9294312f9f0f98286438d34d787b387642e5de0e770c238911f52"
+    }
+  ],
+  "edges": [
+    {
+      "source": "reference",
+      "target": "opening",
+      "relation": "observed_in"
+    },
+    {
+      "source": "reference",
+      "target": "hero",
+      "relation": "observed_in"
+    },
+    {
+      "source": "reference",
+      "target": "tunnel",
+      "relation": "observed_in"
+    },
+    {
+      "source": "reference",
+      "target": "finale",
+      "relation": "observed_in"
+    },
+    {
+      "source": "reference",
+      "target": "cadence",
+      "relation": "observed_in"
+    },
+    {
+      "source": "authorization",
+      "target": "motion_model",
+      "relation": "adopts"
+    },
+    {
+      "source": "motion_model",
+      "target": "tunnel",
+      "relation": "controls"
+    },
+    {
+      "source": "1-1000048979",
+      "target": "tunnel",
+      "relation": "textured_into"
+    },
+    {
+      "source": "1-1000048986",
+      "target": "tunnel",
+      "relation": "textured_into"
+    },
+    {
+      "source": "1-1000048988",
+      "target": "tunnel",
+      "relation": "textured_into"
+    },
+    {
+      "source": "2-1000048977",
+      "target": "tunnel",
+      "relation": "textured_into"
+    },
+    {
+      "source": "2-1000048981",
+      "target": "hero",
+      "relation": "textured_into"
+    },
+    {
+      "source": "2-1000048987",
+      "target": "tunnel",
+      "relation": "textured_into"
+    },
+    {
+      "source": "3-1000048978",
+      "target": "tunnel",
+      "relation": "textured_into"
+    },
+    {
+      "source": "3-1000048982",
+      "target": "tunnel",
+      "relation": "textured_into"
+    },
+    {
+      "source": "4-1000048983",
+      "target": "tunnel",
+      "relation": "textured_into"
+    },
+    {
+      "source": "4-1000048984",
+      "target": "tunnel",
+      "relation": "textured_into"
+    },
+    {
+      "source": "5-1000048985",
+      "target": "tunnel",
+      "relation": "textured_into"
+    },
+    {
+      "source": "editable_project",
+      "target": "project_audit",
+      "relation": "verified_by"
+    },
+    {
+      "source": "control_yaw",
+      "target": "ui_edit_persistence",
+      "relation": "edit_verified_by"
+    },
+    {
+      "source": "project_audit",
+      "target": "ui_edit_persistence",
+      "relation": "contains_evidence"
+    },
+    {
+      "source": "opening-crystal-background-v1",
+      "target": "opening",
+      "relation": "composited_into"
+    },
+    {
+      "source": "opening-white-flower-cutout-v1",
+      "target": "opening",
+      "relation": "composited_into"
+    },
+    {
+      "source": "finale-background-inpaint-v1",
+      "target": "finale",
+      "relation": "composited_into"
+    },
+    {
+      "source": "generated_provenance",
+      "target": "opening-crystal-background-v1",
+      "relation": "documents"
+    },
+    {
+      "source": "generated_provenance",
+      "target": "opening-white-flower-cutout-v1",
+      "relation": "documents"
+    },
+    {
+      "source": "generated_provenance",
+      "target": "finale-background-inpaint-v1",
+      "relation": "documents"
+    },
+    {
+      "source": "reference",
+      "target": "opening-crystal-background-v1",
+      "relation": "source_of_derivative"
+    },
+    {
+      "source": "reference",
+      "target": "opening-white-flower-cutout-v1",
+      "relation": "source_of_derivative"
+    },
+    {
+      "source": "reference",
+      "target": "finale-background-inpaint-v1",
+      "relation": "source_of_derivative"
+    },
+    {
+      "source": "motion_model",
+      "target": "control_travel",
+      "relation": "implemented_by"
+    },
+    {
+      "source": "control_travel",
+      "target": "tunnel",
+      "relation": "controls"
+    },
+    {
+      "source": "editable_project",
+      "target": "control_travel",
+      "relation": "contains"
+    },
+    {
+      "source": "control_travel",
+      "target": "project_audit",
+      "relation": "verified_by"
+    },
+    {
+      "source": "motion_model",
+      "target": "control_roll",
+      "relation": "implemented_by"
+    },
+    {
+      "source": "control_roll",
+      "target": "tunnel",
+      "relation": "controls"
+    },
+    {
+      "source": "editable_project",
+      "target": "control_roll",
+      "relation": "contains"
+    },
+    {
+      "source": "control_roll",
+      "target": "project_audit",
+      "relation": "verified_by"
+    },
+    {
+      "source": "motion_model",
+      "target": "control_yaw",
+      "relation": "implemented_by"
+    },
+    {
+      "source": "control_yaw",
+      "target": "tunnel",
+      "relation": "controls"
+    },
+    {
+      "source": "editable_project",
+      "target": "control_yaw",
+      "relation": "contains"
+    },
+    {
+      "source": "control_yaw",
+      "target": "project_audit",
+      "relation": "verified_by"
+    },
+    {
+      "source": "opening",
+      "target": "editable_project",
+      "relation": "implemented_in"
+    },
+    {
+      "source": "hero",
+      "target": "editable_project",
+      "relation": "implemented_in"
+    },
+    {
+      "source": "tunnel",
+      "target": "editable_project",
+      "relation": "implemented_in"
+    },
+    {
+      "source": "finale",
+      "target": "editable_project",
+      "relation": "implemented_in"
+    },
+    {
+      "source": "editable_project",
+      "target": "final_video",
+      "relation": "renders_to"
+    },
+    {
+      "source": "user-rework-v2",
+      "target": "visual_qa",
+      "relation": "supersedes_visual_acceptance"
+    },
+    {
+      "source": "user-rework-v2",
+      "target": "v2-opening-constraints",
+      "relation": "requires"
+    },
+    {
+      "source": "user-rework-v2",
+      "target": "v2-tunnel-constraints",
+      "relation": "requires"
+    },
+    {
+      "source": "user-rework-v2",
+      "target": "v2-finale-constraints",
+      "relation": "requires"
+    },
+    {
+      "source": "v2-opening-constraints",
+      "target": "opening",
+      "relation": "revises"
+    },
+    {
+      "source": "v2-tunnel-constraints",
+      "target": "tunnel",
+      "relation": "revises"
+    },
+    {
+      "source": "v2-finale-constraints",
+      "target": "finale",
+      "relation": "revises"
+    },
+    {
+      "source": "v2-upscaled-assets",
+      "target": "v2-project",
+      "relation": "textured_into"
+    },
+    {
+      "source": "v2-project",
+      "target": "v2-structural-audit",
+      "relation": "checked_by"
+    },
+    {
+      "source": "v2-project",
+      "target": "v2-video",
+      "relation": "rendered_as"
+    },
+    {
+      "source": "v2-video",
+      "target": "v2-visual-acceptance",
+      "relation": "reviewed_by"
+    },
+    {
+      "source": "user-rework-v2",
+      "target": "v2-project",
+      "relation": "authorizes"
+    },
+    {
+      "source": "user-rework-v2",
+      "target": "v2-user-issue-01-opening-push-in",
+      "relation": "requires"
+    },
+    {
+      "source": "v2-user-issue-01-opening-push-in",
+      "target": "v2-opening-constraints",
+      "relation": "refines"
+    },
+    {
+      "source": "user-rework-v2",
+      "target": "v2-user-issue-02-clustered-white-petals",
+      "relation": "requires"
+    },
+    {
+      "source": "v2-user-issue-02-clustered-white-petals",
+      "target": "v2-opening-constraints",
+      "relation": "refines"
+    },
+    {
+      "source": "user-rework-v2",
+      "target": "v2-user-issue-03-irregular-hero-fracture",
+      "relation": "requires"
+    },
+    {
+      "source": "v2-user-issue-03-irregular-hero-fracture",
+      "target": "v2-opening-constraints",
+      "relation": "refines"
+    },
+    {
+      "source": "user-rework-v2",
+      "target": "v2-user-issue-04-near-square-tunnel",
+      "relation": "requires"
+    },
+    {
+      "source": "v2-user-issue-04-near-square-tunnel",
+      "target": "v2-tunnel-constraints",
+      "relation": "refines"
+    },
+    {
+      "source": "user-rework-v2",
+      "target": "v2-user-issue-05-many-small-depth-scattered-CG",
+      "relation": "requires"
+    },
+    {
+      "source": "v2-user-issue-05-many-small-depth-scattered-CG",
+      "target": "v2-tunnel-constraints",
+      "relation": "refines"
+    },
+    {
+      "source": "user-rework-v2",
+      "target": "v2-user-issue-06-shake-and-debris",
+      "relation": "requires"
+    },
+    {
+      "source": "v2-user-issue-06-shake-and-debris",
+      "target": "v2-tunnel-constraints",
+      "relation": "refines"
+    },
+    {
+      "source": "user-rework-v2",
+      "target": "v2-user-issue-07-waifu2x-2k",
+      "relation": "requires"
+    },
+    {
+      "source": "v2-user-issue-07-waifu2x-2k",
+      "target": "v2-upscaled-assets",
+      "relation": "refines"
+    },
+    {
+      "source": "user-rework-v2",
+      "target": "v2-user-issue-08-finale-reflection-transition",
+      "relation": "requires"
+    },
+    {
+      "source": "v2-user-issue-08-finale-reflection-transition",
+      "target": "v2-finale-constraints",
+      "relation": "refines"
+    },
+    {
+      "source": "user-rework-v2",
+      "target": "v2-user-issue-09-female-white-hair",
+      "relation": "requires"
+    },
+    {
+      "source": "v2-user-issue-09-female-white-hair",
+      "target": "v2-finale-constraints",
+      "relation": "refines"
+    },
+    {
+      "source": "user-rework-v2",
+      "target": "v2-user-issue-10-same-shards-and-death-hole",
+      "relation": "requires"
+    },
+    {
+      "source": "v2-user-issue-10-same-shards-and-death-hole",
+      "target": "v2-finale-constraints",
+      "relation": "refines"
+    },
+    {
+      "source": "user-rework-v2",
+      "target": "v2-tunnel-glass-supplement",
+      "relation": "requires"
+    },
+    {
+      "source": "v2-tunnel-glass-supplement",
+      "target": "v2-tunnel-constraints",
+      "relation": "refines"
+    },
+    {
+      "source": "v2-structural-audit",
+      "target": "v2-structural-audit-initial-d74c18d85326",
+      "relation": "has_historical_run"
+    },
+    {
+      "source": "reference",
+      "target": "v3-reference-recheck",
+      "relation": "supplies"
+    },
+    {
+      "source": "user-rework-v3",
+      "target": "v3-reference-recheck",
+      "relation": "motivates"
+    },
+    {
+      "source": "motion_model",
+      "target": "user-rework-v3",
+      "relation": "preserved_by"
+    },
+    {
+      "source": "user-rework-v3",
+      "target": "v3-requirement-longitudinal-stream",
+      "relation": "requires"
+    },
+    {
+      "source": "v3-reference-recheck",
+      "target": "v3-requirement-longitudinal-stream",
+      "relation": "supports"
+    },
+    {
+      "source": "v3-requirement-longitudinal-stream",
+      "target": "v3-continuity-audit",
+      "relation": "partly_checked_by_structure"
+    },
+    {
+      "source": "user-rework-v3",
+      "target": "v3-requirement-tunnel-haze",
+      "relation": "requires"
+    },
+    {
+      "source": "v3-reference-recheck",
+      "target": "v3-requirement-tunnel-haze",
+      "relation": "supports"
+    },
+    {
+      "source": "v3-requirement-tunnel-haze",
+      "target": "v3-continuity-audit",
+      "relation": "partly_checked_by_structure"
+    },
+    {
+      "source": "user-rework-v3",
+      "target": "v3-requirement-hero-motes",
+      "relation": "requires"
+    },
+    {
+      "source": "v3-reference-recheck",
+      "target": "v3-requirement-hero-motes",
+      "relation": "supports"
+    },
+    {
+      "source": "v3-requirement-hero-motes",
+      "target": "v3-continuity-audit",
+      "relation": "partly_checked_by_structure"
+    },
+    {
+      "source": "user-rework-v3",
+      "target": "v3-requirement-hero-glass",
+      "relation": "requires"
+    },
+    {
+      "source": "v3-reference-recheck",
+      "target": "v3-requirement-hero-glass",
+      "relation": "supports"
+    },
+    {
+      "source": "v3-requirement-hero-glass",
+      "target": "v3-continuity-audit",
+      "relation": "partly_checked_by_structure"
+    },
+    {
+      "source": "user-rework-v3",
+      "target": "v3-requirement-natural-exit",
+      "relation": "requires"
+    },
+    {
+      "source": "v3-reference-recheck",
+      "target": "v3-requirement-natural-exit",
+      "relation": "supports"
+    },
+    {
+      "source": "v3-requirement-natural-exit",
+      "target": "v3-continuity-audit",
+      "relation": "partly_checked_by_structure"
+    },
+    {
+      "source": "user-rework-v3",
+      "target": "v3-requirement-diamond-nearfield",
+      "relation": "requires"
+    },
+    {
+      "source": "v3-reference-recheck",
+      "target": "v3-requirement-diamond-nearfield",
+      "relation": "supports"
+    },
+    {
+      "source": "v3-requirement-diamond-nearfield",
+      "target": "v3-continuity-audit",
+      "relation": "partly_checked_by_structure"
+    },
+    {
+      "source": "user-rework-v3",
+      "target": "v3-requirement-finale-continuity",
+      "relation": "requires"
+    },
+    {
+      "source": "v3-reference-recheck",
+      "target": "v3-requirement-finale-continuity",
+      "relation": "supports"
+    },
+    {
+      "source": "v3-requirement-finale-continuity",
+      "target": "v3-continuity-audit",
+      "relation": "partly_checked_by_structure"
+    },
+    {
+      "source": "user-rework-v3",
+      "target": "v3-requirement-key-glass-quality",
+      "relation": "requires"
+    },
+    {
+      "source": "v3-reference-recheck",
+      "target": "v3-requirement-key-glass-quality",
+      "relation": "supports"
+    },
+    {
+      "source": "v3-requirement-key-glass-quality",
+      "target": "v3-continuity-audit",
+      "relation": "partly_checked_by_structure"
+    },
+    {
+      "source": "v3-final-project",
+      "target": "v3-acceptance-report",
+      "relation": "verified_or_documented_by"
+    },
+    {
+      "source": "v3-final-project",
+      "target": "v3-continuity-audit",
+      "relation": "verified_or_documented_by"
+    },
+    {
+      "source": "v3-final-project",
+      "target": "v3-portability",
+      "relation": "verified_or_documented_by"
+    },
+    {
+      "source": "v3-final-project",
+      "target": "v3-finale-timing-refinement",
+      "relation": "verified_or_documented_by"
+    },
+    {
+      "source": "v3-final-project",
+      "target": "v3-browser-playback",
+      "relation": "verified_by"
+    },
+    {
+      "source": "v3-final-project",
+      "target": "v31-optical-refinement",
+      "relation": "preserved_baseline_for"
+    },
+    {
+      "source": "v31-optical-refinement",
+      "target": "v31-final-project",
+      "relation": "produces"
+    },
+    {
+      "source": "v31-final-project",
+      "target": "v31-structural-audit",
+      "relation": "partly_verified_by"
+    },
+    {
+      "source": "v31-final-project",
+      "target": "v31-edit-persistence",
+      "relation": "verified_by"
+    },
+    {
+      "source": "v31-final-project",
+      "target": "v31-visual-acceptance",
+      "relation": "reviewed_by"
+    },
+    {
+      "source": "v3-requirement-key-glass-quality",
+      "target": "v31-optical-refinement",
+      "relation": "motivates"
+    },
+    {
+      "source": "v31-final-project",
+      "target": "v31-video",
+      "relation": "rendered_as"
+    },
+    {
+      "source": "v31-video",
+      "target": "v31-browser-check",
+      "relation": "verified_by"
+    },
+    {
+      "source": "v31-final-project",
+      "target": "v31-portability",
+      "relation": "verified_by"
+    },
+    {
+      "source": "v31-video",
+      "target": "v31-render-provenance",
+      "relation": "traced_by"
+    },
+    {
+      "source": "user-v32-finale-feedback",
+      "target": "v32-finale-glass",
+      "relation": "requires"
+    },
+    {
+      "source": "v31-final-project",
+      "target": "v32-final-project",
+      "relation": "preserved_baseline_for"
+    },
+    {
+      "source": "v32-final-project",
+      "target": "v32-prefix-proof",
+      "relation": "partly_verified_by"
+    },
+    {
+      "source": "v32-ellipse-source",
+      "target": "v32-final-project",
+      "relation": "corrected_in"
+    },
+    {
+      "source": "v32-finale-glass",
+      "target": "v32-final-project",
+      "relation": "implemented_in"
+    },
+    {
+      "source": "v32-final-project",
+      "target": "v32-acceptance",
+      "relation": "reviewed_by"
+    },
+    {
+      "source": "v32-final-project",
+      "target": "v32-video",
+      "relation": "rendered_as"
+    },
+    {
+      "source": "v32-video",
+      "target": "v32-browser",
+      "relation": "verified_by"
+    }
+  ]
+}

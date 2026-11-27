@@ -1,0 +1,14 @@
+{
+  "mcp_for_blender": {
+    "repository": "https://github.com/ahujasid/mcp-for-blender",
+    "commit": "5a3618fccb2d982d0dd61e7a1879912c3100073b",
+    "acquisition": "GitHub API archive; Git transport failed",
+    "archive_sha256": "b0fd779ba92ae73a9ed0300c59002294e59d54e9a767ac57ad1f3bd0f1f69752",
+    "path": "tools\\vendor\\mcp-for-blender-5a3618f",
+    "executed": false
+  },
+  "renderer": "Installed Blender 5.2.2 LTS / bpy",
+  "analysis": "Installed OpenCV / NumPy / Pillow",
+  "skill": "reference-motion-reconstruction, installed globally",
+  "scope": "No third-party installer executed; primary automation uses bpy."
+}

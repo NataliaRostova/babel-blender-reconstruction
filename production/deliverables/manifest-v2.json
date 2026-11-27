@@ -1,0 +1,593 @@
+{
+  "schema_version": 1,
+  "archive_root": "BABEL_V2",
+  "created_at_utc": "2026-10-24T03:59:23.484608+00:00",
+  "path_base": "All file paths are relative to the extracted BABEL_V2 directory.",
+  "external_runtime_requirements": [
+    "Blender 5.2 LTS",
+    "Python 3.11+",
+    "FFmpeg"
+  ],
+  "QA_evidence": {
+    "present": [
+      "acceptance-v2.md",
+      "video-audit-v2.json",
+      "rework-v2-audit.json",
+      "browser-v2.json",
+      "review-v2.html",
+      "build-manifest-v2.json",
+      "finale-v2-topology.json",
+      "upscale-audit.json"
+    ],
+    "not_present": [],
+    "interpretation": "Presence is not a pass. Read each evidence file and compare its source hashes."
+  },
+  "acceptance": "Packaging does not declare visual or technical project acceptance.",
+  "files": [
+    {
+      "path": "BABEL_Reconstruction_v2_delivery.blend",
+      "bytes": 54236775,
+      "sha256": "e58d753041e322af5de9b44c73e6d64709546040c3f96c72e2e49118cceaed18"
+    },
+    {
+      "path": "README-V2.md",
+      "bytes": 10276,
+      "sha256": "d5f48f859e926175b925cacdc3231eb118b0d052092120bab3fa41b3e9742ae6"
+    },
+    {
+      "path": "Render-V2.ps1",
+      "bytes": 4004,
+      "sha256": "e186c402664de383600ff4301a3e95f8e095c426637871faa52bf4502ba6d33e"
+    },
+    {
+      "path": "assets/audio/reference_mix.m4a",
+      "bytes": 481344,
+      "sha256": "3d45b7182cc1be3cfb8621a2a7feded6cbe82727dd76a325926db6ddafcbd991"
+    },
+    {
+      "path": "assets/cg-2k/1-1000048979.png",
+      "bytes": 3213672,
+      "sha256": "53951e3dba63c65a76a3f7ee0ae77a8d2c88124dcd409fa5d95dc56c7e485f6c"
+    },
+    {
+      "path": "assets/cg-2k/1-1000048986.png",
+      "bytes": 2701635,
+      "sha256": "8dfac2693fe0481be9c11a1d83dabab8da3579da0514cd46b2869e4800b44331"
+    },
+    {
+      "path": "assets/cg-2k/1-1000048988.png",
+      "bytes": 2138284,
+      "sha256": "19fa221c3c65ef97069e7ab207f01217a41a27a08396ad0efac02a12f16c7a59"
+    },
+    {
+      "path": "assets/cg-2k/2-1000048977.png",
+      "bytes": 2349359,
+      "sha256": "c26efc348bf478c4df746e97eea72c57ec630a86d94b42a7047e79a543775dfc"
+    },
+    {
+      "path": "assets/cg-2k/2-1000048981.png",
+      "bytes": 4458781,
+      "sha256": "2ed41770d778ebfeb415bb2dbc4d15f13134f3fdcc3f4bd29f1e9bf031945b0c"
+    },
+    {
+      "path": "assets/cg-2k/2-1000048987.png",
+      "bytes": 2661137,
+      "sha256": "19c523ef290e799fe78352b97845b45445cf01b36e02495524a48bc429cbde45"
+    },
+    {
+      "path": "assets/cg-2k/3-1000048978.png",
+      "bytes": 2088364,
+      "sha256": "835626865a53c8905a7bdf37759c12c8b6e1db6e75ade5f8f4579659649789c7"
+    },
+    {
+      "path": "assets/cg-2k/3-1000048982.png",
+      "bytes": 2217694,
+      "sha256": "9c2bdbe79c9c0996de09e0bd18449525548ccabfc2fc45ae685e865b4861b0b8"
+    },
+    {
+      "path": "assets/cg-2k/4-1000048983.png",
+      "bytes": 2127049,
+      "sha256": "63029a42c17e7bd4632c609828707a44870e826f38078f2029e5bb710cf6639e"
+    },
+    {
+      "path": "assets/cg-2k/4-1000048984.png",
+      "bytes": 2186098,
+      "sha256": "a56a8e47130ab5e53745b095f20271e99092a17258ea671a392c389f03c5d425"
+    },
+    {
+      "path": "assets/cg-2k/5-1000048985.png",
+      "bytes": 2679339,
+      "sha256": "0adb4abd11cb5c762f6355744b91f235fcca1859ba07aa45c3341f095f4437a9"
+    },
+    {
+      "path": "assets/cg-2k/provenance.json",
+      "bytes": 26063,
+      "sha256": "e7e63daafd7ca895b17a210d44b8b39df505a34db0911d9535a2472fec363690"
+    },
+    {
+      "path": "assets/cg/1-1000048979.jpg",
+      "bytes": 99941,
+      "sha256": "8404c456f5a46d95ea30a7b63079b779df1bc586de5e677762cd5c7f4b2775cc"
+    },
+    {
+      "path": "assets/cg/1-1000048986.jpg",
+      "bytes": 79327,
+      "sha256": "3ea5bb72df99fa0a7d4c52f7a329f29dc2a9156c962396849fd0c7f13326e94c"
+    },
+    {
+      "path": "assets/cg/1-1000048988.jpg",
+      "bytes": 59348,
+      "sha256": "ca6573e996edd9c090c5f47d26206267cab52b06a74ed3409aaef92dc3ea9805"
+    },
+    {
+      "path": "assets/cg/2-1000048977.jpg",
+      "bytes": 69397,
+      "sha256": "a9d3a9bdfb7a14992dc967bffb9e9f1fdfc2f39188d87d59a826ef5eb5159a10"
+    },
+    {
+      "path": "assets/cg/2-1000048981.jpg",
+      "bytes": 152370,
+      "sha256": "35853ae30c7d172780312fb687d71849f1742f6e241df7628adb47dafffbe34c"
+    },
+    {
+      "path": "assets/cg/2-1000048987.jpg",
+      "bytes": 81320,
+      "sha256": "e6be6edfab5df6c817234826f6e8ea40469db2de49fb9d6422a7a3e33044b147"
+    },
+    {
+      "path": "assets/cg/3-1000048978.jpg",
+      "bytes": 60658,
+      "sha256": "e3c998886f4b41b28a65f82daaca81563ffc5e7bd5724c5c1019fcc0b1a11251"
+    },
+    {
+      "path": "assets/cg/3-1000048982.jpg",
+      "bytes": 72844,
+      "sha256": "cbde5b0aa216b1661a7b142739cfcd00e7eff5203adaf3f014063357dca2cade"
+    },
+    {
+      "path": "assets/cg/4-1000048983.jpg",
+      "bytes": 70037,
+      "sha256": "60ff8e1bd7e194b5d77908bde58edd75d6dad9c7025a53549db48ab2d11fcdbb"
+    },
+    {
+      "path": "assets/cg/4-1000048984.jpg",
+      "bytes": 60139,
+      "sha256": "6cc42a7c8437dcac23016804aa9f0a1a23b3d830a1d7e9effb3474069fc8384b"
+    },
+    {
+      "path": "assets/cg/5-1000048985.jpg",
+      "bytes": 84033,
+      "sha256": "b7d077905199f91dbfa3b7f962ac4167abc119ee69997c6b129907eaf8645861"
+    },
+    {
+      "path": "assets/finale/babel-official-banner.jpg",
+      "bytes": 330324,
+      "sha256": "58abeeb904a6107c0a5ad81a73f9c31b00fc05f1fbae2448a0bead2f4707df4e"
+    },
+    {
+      "path": "assets/finale/babel-rerun.png",
+      "bytes": 3177113,
+      "sha256": "9c79ed368988e50996a84415ddf68e62bcb4d6d4543e4a07835e50ededeab070"
+    },
+    {
+      "path": "assets/finale/background-inpaint-v1.png",
+      "bytes": 2055012,
+      "sha256": "6b2d74f54821db36bd904f868210f10931c14cc09c5fb90005679d775eb748d7"
+    },
+    {
+      "path": "assets/finale/background-repaired-v2-2x.png",
+      "bytes": 4980974,
+      "sha256": "946f0f27572675f12cb2f9d95d50989729e4f89ad5f6603051d411f889cf07e1"
+    },
+    {
+      "path": "assets/finale/background-repaired-v2.png",
+      "bytes": 1996053,
+      "sha256": "d18f7bb24b3cf2fd7bcfbfa3d3aa4eb23a42ed1ef75875c4d234e9e33a954b3a"
+    },
+    {
+      "path": "assets/finale/reference-static-plate.png",
+      "bytes": 1608157,
+      "sha256": "d1a919097b650e781507850f6218e7829ccbaae30995df563a8ae1ebb0df1a37"
+    },
+    {
+      "path": "assets/finale/sources.json",
+      "bytes": 513,
+      "sha256": "8fefc926cd9acc8153f93a42e410644d06701b30deb47e0ef710c0b77c7621e9"
+    },
+    {
+      "path": "assets/finale/upscale-provenance.json",
+      "bytes": 3015,
+      "sha256": "f86a2e8501bcbaee932eed2a2c8412c8b0629eabc9fa1275f9f626e858e5bf38"
+    },
+    {
+      "path": "assets/fonts/simsun.ttc",
+      "bytes": 18008680,
+      "sha256": "05068fa1acae212120dcc7e98c884b174a6eca252a636b4b64030235473ec27e"
+    },
+    {
+      "path": "assets/generated-provenance.json",
+      "bytes": 5398,
+      "sha256": "f6664799b446da55ff858de7194c8359286fffb288cd193d1070303843df0c7f"
+    },
+    {
+      "path": "assets/opening/crystal-background-v1-2x.png",
+      "bytes": 2121015,
+      "sha256": "e0edf5219da42338de32d48da6045c69da0d7b6498319251c5fd24cab7db2b9f"
+    },
+    {
+      "path": "assets/opening/crystal-background-v1.png",
+      "bytes": 1225327,
+      "sha256": "d8f4ea4c0343c6f6ccc0c213e3d04c025460663f60a9a66da006e25b3f98da55"
+    },
+    {
+      "path": "assets/opening/upscale-provenance.json",
+      "bytes": 6163,
+      "sha256": "d2cc01f8db4c2f0bb8f3e9f7ec20c9ac0068802ce3334f17ecd78c74eb7da42a"
+    },
+    {
+      "path": "assets/opening/white-flower-cutout-v1-2x.png",
+      "bytes": 547847,
+      "sha256": "2350ef708407da2eac1129618ff184c3961fe8c8de66327503375e8483b86c73"
+    },
+    {
+      "path": "assets/opening/white-flower-cutout-v1.png",
+      "bytes": 203291,
+      "sha256": "0185346c783a51154a1d31cf47abe03781b2d77ab82f506b00462fb8fb6a3fe7"
+    },
+    {
+      "path": "assets/reference/EXAMPLE.mp4",
+      "bytes": 49200780,
+      "sha256": "66a94eb632481d98aef0ca6a282ae8afa3093a60b0ae45c834679fa714e641d0"
+    },
+    {
+      "path": "assets/titles-v2/opening-line-1.png",
+      "bytes": 808799,
+      "sha256": "d357615ac73b880cd03a18f1f2b08cc9bd9b36c6f1eea86cfec7f537ceeb8a16"
+    },
+    {
+      "path": "assets/titles-v2/opening-line-2.png",
+      "bytes": 805890,
+      "sha256": "0cbc7c970f89a77b7a6be3ddda71723501a57e04202869011f93560f5118579e"
+    },
+    {
+      "path": "assets/titles/hero-lines-v2.png",
+      "bytes": 814538,
+      "sha256": "13149eb8d6b42b07e483923985b60984aaa54fe718d624ee7e6ddfffcd6b5a21"
+    },
+    {
+      "path": "assets/titles/opening-line-1.png",
+      "bytes": 455681,
+      "sha256": "303097df8229ed7ba6135f700701f9ba660a66236a1ceb42752439848a9859b0"
+    },
+    {
+      "path": "assets/titles/opening-line-2.png",
+      "bytes": 454574,
+      "sha256": "67561bf1883c2964fbc6aff1364f7981f8293f015033ab2279b60539264b888d"
+    },
+    {
+      "path": "config/scene-v2.json",
+      "bytes": 1777,
+      "sha256": "73729f90e3c22b3869db2cf011c452378a611e11ce45469acf42865281cc7468"
+    },
+    {
+      "path": "config/scene.json",
+      "bytes": 773,
+      "sha256": "9a54ade72ebdcd8c3eb17eb7d0d5a854e0118cf14796a5f280b45bf8613ffbae"
+    },
+    {
+      "path": "deliverables/BABEL_v2_1440p.mp4",
+      "bytes": 28036783,
+      "sha256": "0cceedd656a8ad6c9fd060c34ad7861ccad64511a13a45b22f772b5bca8ba4b7"
+    },
+    {
+      "path": "docs/reference-analysis/asset-source-research.md",
+      "bytes": 8123,
+      "sha256": "61f9bb0c35824f3ff2fe4d4803ed859a80da5bc81ee4277b1e7ec34459c45f93"
+    },
+    {
+      "path": "docs/reference-analysis/cadence_analysis.json",
+      "bytes": 2506,
+      "sha256": "2de36ed05bbb70d61383f0060a05ee8319e5894ab6a7cdc9cf35938694490c78"
+    },
+    {
+      "path": "docs/reference-analysis/reference-analysis.md",
+      "bytes": 7894,
+      "sha256": "4ce98d0ddeefab72296865547d614f5f12c692bbb8dfc217a85182b54c197d81"
+    },
+    {
+      "path": "docs/reference-analysis/video_metadata.json",
+      "bytes": 117,
+      "sha256": "af91d97aace9604662a490cb723928d9e92773988e6e55afea38229b8d023b3f"
+    },
+    {
+      "path": "docs/research-and-decisions.md",
+      "bytes": 6567,
+      "sha256": "5369267cc5d3726daeb1a6c3c95ea7d1b5059b76cd27da0a5028aeb9e8a8aad1"
+    },
+    {
+      "path": "docs/rework-v2.md",
+      "bytes": 8832,
+      "sha256": "08e73166a0527b4c5d435ded1cf1be326752388a67ab518557f6b3cd072200f1"
+    },
+    {
+      "path": "knowledge/README.md",
+      "bytes": 383,
+      "sha256": "741cfb2ef5d150085fda5aad1833ae6b4bad9fcc528a51f23e986f5a9db517ee"
+    },
+    {
+      "path": "knowledge/graph.json",
+      "bytes": 33632,
+      "sha256": "6eb8b2ec0c211908b58f60e01472a3913da95e4c2c4186266e26651ce91d3825"
+    },
+    {
+      "path": "qa/acceptance-v2.md",
+      "bytes": 7009,
+      "sha256": "53c830184003c467c25f53118cab23f442d23357e7fbb3618387b2ec3ac8519f"
+    },
+    {
+      "path": "qa/browser-delivery-v2.png",
+      "bytes": 53500,
+      "sha256": "0c492c1d5d02f1fb29864120c820cba29cad642dff024be1ffa9f7d2a689b94e"
+    },
+    {
+      "path": "qa/browser-v2.json",
+      "bytes": 1763,
+      "sha256": "3ff2b86808f0d5fc6828d65ecb978e7419a5427b64b1b689ed45ad11ce40289d"
+    },
+    {
+      "path": "qa/build-manifest-v2.json",
+      "bytes": 3523,
+      "sha256": "0d44426318efc0c3b1ac450bd8fef0c13ec89d793bee2abf967ab09d99cc38a4"
+    },
+    {
+      "path": "qa/comparison-v2-1.jpg",
+      "bytes": 975124,
+      "sha256": "a62f9d56cc6c28c39c1bd637035adc63c179b60a7bf901dbc3bf5823aeb8a6fd"
+    },
+    {
+      "path": "qa/comparison-v2-2.jpg",
+      "bytes": 1880734,
+      "sha256": "be06e33f89076615f62d59b0f9c65789806369f4288357f95f04e8ec67fccfa5"
+    },
+    {
+      "path": "qa/comparison-v2-3.jpg",
+      "bytes": 1570315,
+      "sha256": "35a1ced6ddb603c953a1373f626b3d9a2396a282e87ceb8e8c21e6cc021f5d9a"
+    },
+    {
+      "path": "qa/comparison-v2.json",
+      "bytes": 14168,
+      "sha256": "a8b2e58094910ac947b0fd83de85d4c8d75b037e2caa88d55a3d7fd699128143"
+    },
+    {
+      "path": "qa/delivery-version-v2.json",
+      "bytes": 581,
+      "sha256": "39adefe28299558dd0ec16ed18664d25ced69dd01c461f2c4c8fedd761a4e082"
+    },
+    {
+      "path": "qa/encode-path-audit-v2.json",
+      "bytes": 801,
+      "sha256": "0a08693c9af9c93241375dab1a47f09dfbcb467201e4b806f632477a70cb7c6f"
+    },
+    {
+      "path": "qa/finale-light-refinement-v2.json",
+      "bytes": 570,
+      "sha256": "6906eaac2320bbfba6616ae9879bdfffb4e4ac92a0ccf7248268b4a5e9ee5288"
+    },
+    {
+      "path": "qa/finale-v2-topology.json",
+      "bytes": 1581,
+      "sha256": "df40fe1e2dc39d068790c4f20ee84b6e337b60d639bac62044bd9fe689a99914"
+    },
+    {
+      "path": "qa/frame-map.json",
+      "bytes": 39033,
+      "sha256": "a9a67a94fa6f21c4134766a5f29229fd66d49ff1f897ba61c9e5f883f0d70242"
+    },
+    {
+      "path": "qa/hero-separation-refinement-v2.json",
+      "bytes": 358,
+      "sha256": "ea84d82babe0897d9d81acb7ae0c37fbd6e83dc6167480dc9b7f081a9ebd134b"
+    },
+    {
+      "path": "qa/metadata-patch-v2.json",
+      "bytes": 3878,
+      "sha256": "4ab1950c500a1f1d15c91dedccebc9195f9229e171755d5f8779ee719eb81e84"
+    },
+    {
+      "path": "qa/portability-v2.json",
+      "bytes": 1630,
+      "sha256": "b3828eeec13ed1b12fe159403d0b5b397f1d43b066593fc0cda01addc3dcfa90"
+    },
+    {
+      "path": "qa/render-v2-final-0001-0219.json",
+      "bytes": 163,
+      "sha256": "b1e6dd570bccbaa040dba74a5f6ed2848e34791490f65b5b82abae1c2fc71ced"
+    },
+    {
+      "path": "qa/render-v2-final-0180-0244.json",
+      "bytes": 166,
+      "sha256": "9c339700a6c7e5b99b8700ed28922edb799a9607dc110f5c87c0daf27569301b"
+    },
+    {
+      "path": "qa/render-v2-final-0381-0395.json",
+      "bytes": 166,
+      "sha256": "0cdcf7c57b1858db46ef78f8b0805d09c951c3f934b1f4a6750d253f3bf08e7d"
+    },
+    {
+      "path": "qa/render-v2-final.json",
+      "bytes": 167,
+      "sha256": "df7c37f2eb885e5fd397c0620abf0bace7430803a858b7ef2802026e38514f98"
+    },
+    {
+      "path": "qa/render-v2-finale-refined-0391-0391.json",
+      "bytes": 165,
+      "sha256": "1504fc768d733df955e1d6482e22c2a254d20ad10b30c4da22ed01ce78fb87c7"
+    },
+    {
+      "path": "qa/render-v2-petal-refined-0122-0122.json",
+      "bytes": 166,
+      "sha256": "a7758d70b13951ccdeeb6fbc552d96e5105ec802b62c8c0adfe63cb4e1351ed7"
+    },
+    {
+      "path": "qa/review-v2.html",
+      "bytes": 5435,
+      "sha256": "c908d776d5d16c371fc80b6d1cc5823961da4e81d694d91b95578bc8b74d3613"
+    },
+    {
+      "path": "qa/rework-v2-audit-initial-d74c18d85326.json",
+      "bytes": 1142187,
+      "sha256": "25f930a0168dd41421817433f9dbd7bcbdcc976a9ab33f50f382fe0295be8e27"
+    },
+    {
+      "path": "qa/rework-v2-audit.json",
+      "bytes": 25671,
+      "sha256": "338696161b6f09d5ed624cde20c5cd35c105ca48f353570c5c4d6a8893d0d808"
+    },
+    {
+      "path": "qa/ui-edit-persistence-v2.json",
+      "bytes": 3434,
+      "sha256": "63655c0642eccdecede7884cb7726bb3a0cb542411f5d4fb108f53c8735b8dc8"
+    },
+    {
+      "path": "qa/ui-edit-v2.json",
+      "bytes": 1577,
+      "sha256": "930dbd7cb1cb38920e8780b5f0d0e8ac487ef06c54e0573ea337024d37f276b9"
+    },
+    {
+      "path": "qa/unaffected-frame-comparison-v2.json",
+      "bytes": 350,
+      "sha256": "7e294eea96900bffa7a01a6e3a0c1f5c3b26f55e801261aa30c1f71d3f0b7d5e"
+    },
+    {
+      "path": "qa/upscale-audit.json",
+      "bytes": 4803,
+      "sha256": "4aaf169c3aec212d000c741b549e7c05eaf057f4403c46bf589b0eb13eba0afc"
+    },
+    {
+      "path": "qa/video-audit-v2.json",
+      "bytes": 177385,
+      "sha256": "a4ea3a8ccfa0fdf5be8006e0947ca9e90e7e6c1d74705a5964da2412fae6568e"
+    },
+    {
+      "path": "scripts/build_scene_v2.py",
+      "bytes": 20820,
+      "sha256": "881a44987356811f56e73a61d165aba6877f0bc1aa2964382c83226af6cc339d"
+    },
+    {
+      "path": "scripts/encode_video.py",
+      "bytes": 2549,
+      "sha256": "e82e3f03d2e7857cc9ca1fc15360072655a9cad5ac499ac505bdf197dba29d2b"
+    },
+    {
+      "path": "scripts/make_comparison_v2.py",
+      "bytes": 7385,
+      "sha256": "5339aba0c9f37a8701e0258c7aae8b7ac51256bb4103cd7b8303a6185d8e0d1d"
+    },
+    {
+      "path": "scripts/package_delivery_v2.py",
+      "bytes": 10311,
+      "sha256": "e1d649ae42ca09d5c4e251c386860a30fd7b0ba3bc9772bf415ff83d5abb9ee0"
+    },
+    {
+      "path": "scripts/patch_v2_metadata.py",
+      "bytes": 8817,
+      "sha256": "496d5733ab370addeba3840aa8281290cb84512a98380d795fc8515c1622adcf"
+    },
+    {
+      "path": "scripts/refine_v2_hero_separation.py",
+      "bytes": 3131,
+      "sha256": "2c6994b959b68922395f83559f2267f198d15e272a0e1fba09428a2b6925f3f9"
+    },
+    {
+      "path": "scripts/refine_v2_petals.py",
+      "bytes": 4044,
+      "sha256": "a142cd293ac749aa562ca317836d1cf5d942aa147fb7ee3fe0949ef145ff9d11"
+    },
+    {
+      "path": "scripts/render_sequence.py",
+      "bytes": 1802,
+      "sha256": "fca1b15b070b60a61cf5d19c64f9a57f3d7d29b63729d58f605f4f7664080f88"
+    },
+    {
+      "path": "scripts/rework_finale.py",
+      "bytes": 20157,
+      "sha256": "ba49f190589471d552f6a831c32d4e609e8dbdeed39debee14f1c29c0fb46330"
+    },
+    {
+      "path": "scripts/rework_opening.py",
+      "bytes": 22222,
+      "sha256": "c88816181a2a3b2b897a0fa04fa6990859d078e27cb126366e52c1650c88c5a3"
+    },
+    {
+      "path": "scripts/rework_tunnel.py",
+      "bytes": 10230,
+      "sha256": "e7727e34e687defa5b83cbe04b0216344e56d389513584651cbd67c3d665ab00"
+    },
+    {
+      "path": "scripts/serve_review.py",
+      "bytes": 2202,
+      "sha256": "eb3cfc23cd3ea86e8dd52126d5ea6ecf4ccd2a46947464cb55a83720b5327aa0"
+    },
+    {
+      "path": "scripts/upscale_assets.py",
+      "bytes": 8508,
+      "sha256": "df7052b1d43a69d598ad204f539af46d1f8ce782c4d9fedb36f92f84c00a2343"
+    },
+    {
+      "path": "scripts/validate_portability_v2.py",
+      "bytes": 2553,
+      "sha256": "f5dc37ef0a63caff4220b8c5e8029d29ac303d69168cf754261d5347a40149f6"
+    },
+    {
+      "path": "scripts/validate_rework_v2.py",
+      "bytes": 21242,
+      "sha256": "0968a81866170f7af6b6dddb677cd5cb9d5180583dbb2cc7d0fd945ecfbc2cf7"
+    },
+    {
+      "path": "scripts/validate_video_v2.py",
+      "bytes": 14142,
+      "sha256": "d94600eb056a012552dcced8f8111cfc5462e73feb1586d2453da33c728ff18f"
+    },
+    {
+      "path": "skills/reference-motion-reconstruction/SKILL.md",
+      "bytes": 2899,
+      "sha256": "dfaa1e891866c80e88b24c1b6ba129c7c74303932f1f5dc7558a0530903563e6"
+    },
+    {
+      "path": "tools/dependencies.json",
+      "bytes": 641,
+      "sha256": "5d40b7d33ca97284c0305d4d1926277e30a62df546888d03fa60f8bd41bca3c1"
+    },
+    {
+      "path": "tools/docs/ffmpeg-filters.html",
+      "bytes": 1733316,
+      "sha256": "e1302dbaea6bc8fca4d43768491e691580f7e1545c9f1e054f1740afe5ddcdc0"
+    },
+    {
+      "path": "tools/docs/mesh-api.html",
+      "bytes": 444310,
+      "sha256": "94ce5fb55dd1b12b8343ebf24e3b758a026a25b7cad1c6c4d2abab8f94e3a40c"
+    },
+    {
+      "path": "tools/docs/networkx-node-link.html",
+      "bytes": 34751,
+      "sha256": "786ad45b49fa21cc25caf878c641b8e87e7bf6b4a9a08bad9aac713732f1f362"
+    },
+    {
+      "path": "tools/docs/sources.json",
+      "bytes": 1026,
+      "sha256": "018049f7fa1c67f4851eeaa980a85d99a14874b1004b44f064e642bad0831836"
+    },
+    {
+      "path": "tools/vendor/mcp-for-blender-5a3618f/LICENSE",
+      "bytes": 1071,
+      "sha256": "049501fd54d27852507853a5b88094ca1c6ff97404418a5032f3310eecc9cde6"
+    },
+    {
+      "path": "tools/vendor/mcp-for-blender-5a3618f/README.md",
+      "bytes": 36377,
+      "sha256": "fc96f24d1a05d87e59f3c39b8631cdcfdca6464d92184e9c2e67015f482821eb"
+    }
+  ]
+}

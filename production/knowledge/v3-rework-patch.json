@@ -1,0 +1,259 @@
+{
+  "patch_format": "append nodes and edges after conflict review; not an executable patch",
+  "target": "knowledge/graph.json",
+  "base_version": 5,
+  "suggested_graph_status": "V3 rework authorized; V2 eight visual defects confirmed; V3 render acceptance pending.",
+  "nodes": [
+    {
+      "id": "user-rework-v3",
+      "type": "user_decision",
+      "status": "authorized",
+      "date": "2026-10-24",
+      "text": "User confirmed eight diagnosed defects and authorized continued production. Existing V2 remains preserved."
+    },
+    {
+      "id": "v3-reference-recheck",
+      "type": "observed_evidence",
+      "status": "reviewed",
+      "paths": [
+        "qa/v3-reference/reference-sequence-1.jpg",
+        "qa/v3-reference/reference-sequence-2.jpg",
+        "qa/v3-reference/reference-sequence-3.jpg"
+      ],
+      "reference_frame_convention": "zero based, 30fps",
+      "claim_limit": "Screen evidence only; no recovery of original world units, camera or simulation."
+    },
+    {
+      "id": "v3-continuity-audit",
+      "type": "validation_plan",
+      "status": "script_ready_not_run",
+      "script": "scripts/validate_v3_continuity.py",
+      "claim_limit": "Structural and projection diagnostics only; no visual acceptance."
+    },
+    {
+      "id": "v3-requirement-longitudinal-stream",
+      "type": "acceptance_requirement",
+      "status": "required_not_verified",
+      "reference_frames": [
+        257,
+        450
+      ],
+      "text": "Spread each CG over depth, preserve readable plate hierarchy and match encounter timing.",
+      "specification": "docs/rework-v3.md"
+    },
+    {
+      "id": "v3-requirement-tunnel-haze",
+      "type": "acceptance_requirement",
+      "status": "required_not_verified",
+      "reference_frames": [
+        282,
+        456
+      ],
+      "text": "Local editable haze/scattering in the tunnel; do not hide image content with a full screen overlay.",
+      "specification": "docs/rework-v3.md"
+    },
+    {
+      "id": "v3-requirement-hero-motes",
+      "type": "acceptance_requirement",
+      "status": "required_not_verified",
+      "reference_frames": [
+        165,
+        243
+      ],
+      "text": "Independent animated white particles around the hero after the petal transition.",
+      "specification": "docs/rework-v3.md"
+    },
+    {
+      "id": "v3-requirement-hero-glass",
+      "type": "acceptance_requirement",
+      "status": "required_not_verified",
+      "reference_frames": [
+        243,
+        275
+      ],
+      "text": "Closed irregular glass with visible side facets and changing reflection; non-uniform release trajectories; red-stair proximity.",
+      "specification": "docs/rework-v3.md"
+    },
+    {
+      "id": "v3-requirement-natural-exit",
+      "type": "acceptance_requirement",
+      "status": "required_not_verified",
+      "reference_frames": [
+        282,
+        450
+      ],
+      "text": "No timed hiding of visible groups; continuous screen exit, especially frames 312 to 313.",
+      "specification": "docs/rework-v3.md"
+    },
+    {
+      "id": "v3-requirement-diamond-nearfield",
+      "type": "acceptance_requirement",
+      "status": "required_not_verified",
+      "reference_frames": [
+        444,
+        456
+      ],
+      "text": "Match diamond screen projection, continuing roll and near-lens image fragments.",
+      "specification": "docs/rework-v3.md"
+    },
+    {
+      "id": "v3-requirement-finale-continuity",
+      "type": "acceptance_requirement",
+      "status": "required_not_verified",
+      "reference_frames": [
+        420,
+        480
+      ],
+      "text": "Finale fragments pre-exist in the same tunnel space, tracked into assembly without a visible camera/environment cut.",
+      "specification": "docs/rework-v3.md"
+    },
+    {
+      "id": "v3-requirement-key-glass-quality",
+      "type": "acceptance_requirement",
+      "status": "required_not_verified",
+      "reference_frames": [
+        243,
+        480
+      ],
+      "text": "Opening fracture and final assembly require rendered visual acceptance, not just material or topology checks.",
+      "specification": "docs/rework-v3.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "reference",
+      "target": "v3-reference-recheck",
+      "relation": "supplies"
+    },
+    {
+      "source": "user-rework-v3",
+      "target": "v3-reference-recheck",
+      "relation": "motivates"
+    },
+    {
+      "source": "motion_model",
+      "target": "user-rework-v3",
+      "relation": "preserved_by"
+    },
+    {
+      "source": "user-rework-v3",
+      "target": "v3-requirement-longitudinal-stream",
+      "relation": "requires"
+    },
+    {
+      "source": "v3-reference-recheck",
+      "target": "v3-requirement-longitudinal-stream",
+      "relation": "supports"
+    },
+    {
+      "source": "v3-requirement-longitudinal-stream",
+      "target": "v3-continuity-audit",
+      "relation": "partly_checked_by_structure"
+    },
+    {
+      "source": "user-rework-v3",
+      "target": "v3-requirement-tunnel-haze",
+      "relation": "requires"
+    },
+    {
+      "source": "v3-reference-recheck",
+      "target": "v3-requirement-tunnel-haze",
+      "relation": "supports"
+    },
+    {
+      "source": "v3-requirement-tunnel-haze",
+      "target": "v3-continuity-audit",
+      "relation": "partly_checked_by_structure"
+    },
+    {
+      "source": "user-rework-v3",
+      "target": "v3-requirement-hero-motes",
+      "relation": "requires"
+    },
+    {
+      "source": "v3-reference-recheck",
+      "target": "v3-requirement-hero-motes",
+      "relation": "supports"
+    },
+    {
+      "source": "v3-requirement-hero-motes",
+      "target": "v3-continuity-audit",
+      "relation": "partly_checked_by_structure"
+    },
+    {
+      "source": "user-rework-v3",
+      "target": "v3-requirement-hero-glass",
+      "relation": "requires"
+    },
+    {
+      "source": "v3-reference-recheck",
+      "target": "v3-requirement-hero-glass",
+      "relation": "supports"
+    },
+    {
+      "source": "v3-requirement-hero-glass",
+      "target": "v3-continuity-audit",
+      "relation": "partly_checked_by_structure"
+    },
+    {
+      "source": "user-rework-v3",
+      "target": "v3-requirement-natural-exit",
+      "relation": "requires"
+    },
+    {
+      "source": "v3-reference-recheck",
+      "target": "v3-requirement-natural-exit",
+      "relation": "supports"
+    },
+    {
+      "source": "v3-requirement-natural-exit",
+      "target": "v3-continuity-audit",
+      "relation": "partly_checked_by_structure"
+    },
+    {
+      "source": "user-rework-v3",
+      "target": "v3-requirement-diamond-nearfield",
+      "relation": "requires"
+    },
+    {
+      "source": "v3-reference-recheck",
+      "target": "v3-requirement-diamond-nearfield",
+      "relation": "supports"
+    },
+    {
+      "source": "v3-requirement-diamond-nearfield",
+      "target": "v3-continuity-audit",
+      "relation": "partly_checked_by_structure"
+    },
+    {
+      "source": "user-rework-v3",
+      "target": "v3-requirement-finale-continuity",
+      "relation": "requires"
+    },
+    {
+      "source": "v3-reference-recheck",
+      "target": "v3-requirement-finale-continuity",
+      "relation": "supports"
+    },
+    {
+      "source": "v3-requirement-finale-continuity",
+      "target": "v3-continuity-audit",
+      "relation": "partly_checked_by_structure"
+    },
+    {
+      "source": "user-rework-v3",
+      "target": "v3-requirement-key-glass-quality",
+      "relation": "requires"
+    },
+    {
+      "source": "v3-reference-recheck",
+      "target": "v3-requirement-key-glass-quality",
+      "relation": "supports"
+    },
+    {
+      "source": "v3-requirement-key-glass-quality",
+      "target": "v3-continuity-audit",
+      "relation": "partly_checked_by_structure"
+    }
+  ]
+}

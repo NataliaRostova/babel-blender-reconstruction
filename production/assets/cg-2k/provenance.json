@@ -1,0 +1,667 @@
+{
+  "schema": 1,
+  "purpose": "User-requested local waifu2x enlargement of supplied CG artwork to 2560x1440 before rendering",
+  "limitations": "Neural enlargement preserves illustration layout but does not recover ground-truth missing detail. Original files remain unchanged.",
+  "assets": [
+    {
+      "source_name": "1-1000048979.jpg",
+      "source": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\1-1000048979.jpg",
+      "source_sha256": "8404c456f5a46d95ea30a7b63079b779df1bc586de5e677762cd5c7f4b2775cc",
+      "source_dimensions": [
+        1280,
+        720
+      ],
+      "output": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\1-1000048979.png",
+      "output_sha256": "53951e3dba63c65a76a3f7ee0ae77a8d2c88124dcd409fa5d95dc56c7e485f6c",
+      "output_dimensions": [
+        2560,
+        1440
+      ],
+      "runtime": {
+        "executable": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "executable_sha256": "7ef2efc4c54e1a963046b3a9b0aee6bca5b1487a7c907373035a10f4187a733d",
+        "model_directory": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "model_files": [
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.bin",
+            "sha256": "5329a9375c9cfb64a60a2903fd8ae6e2851d9b069556bf025dbab9d0216fb27c"
+          },
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.param",
+            "sha256": "9b06073e039ca93d5bd79f6bb42016cd98d5bdefa0e9761df6b22b844c39965f"
+          }
+        ],
+        "noise": 0,
+        "scale": 2,
+        "tile": 256,
+        "gpu": 0,
+        "threads": "1:1:1",
+        "tta": false,
+        "format": "png"
+      },
+      "command": [
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "-i",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\1-1000048979.jpg",
+        "-o",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\1-1000048979.png",
+        "-n",
+        "0",
+        "-s",
+        "2",
+        "-t",
+        "256",
+        "-m",
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "-g",
+        "0",
+        "-j",
+        "1:1:1",
+        "-f",
+        "png"
+      ],
+      "seconds": 3.411,
+      "completed_utc": "2026-10-22T11:10:08.604999+00:00"
+    },
+    {
+      "source_name": "1-1000048986.jpg",
+      "source": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\1-1000048986.jpg",
+      "source_sha256": "3ea5bb72df99fa0a7d4c52f7a329f29dc2a9156c962396849fd0c7f13326e94c",
+      "source_dimensions": [
+        1280,
+        720
+      ],
+      "output": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\1-1000048986.png",
+      "output_sha256": "8dfac2693fe0481be9c11a1d83dabab8da3579da0514cd46b2869e4800b44331",
+      "output_dimensions": [
+        2560,
+        1440
+      ],
+      "runtime": {
+        "executable": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "executable_sha256": "7ef2efc4c54e1a963046b3a9b0aee6bca5b1487a7c907373035a10f4187a733d",
+        "model_directory": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "model_files": [
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.bin",
+            "sha256": "5329a9375c9cfb64a60a2903fd8ae6e2851d9b069556bf025dbab9d0216fb27c"
+          },
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.param",
+            "sha256": "9b06073e039ca93d5bd79f6bb42016cd98d5bdefa0e9761df6b22b844c39965f"
+          }
+        ],
+        "noise": 0,
+        "scale": 2,
+        "tile": 256,
+        "gpu": 0,
+        "threads": "1:1:1",
+        "tta": false,
+        "format": "png"
+      },
+      "command": [
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "-i",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\1-1000048986.jpg",
+        "-o",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\1-1000048986.png",
+        "-n",
+        "0",
+        "-s",
+        "2",
+        "-t",
+        "256",
+        "-m",
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "-g",
+        "0",
+        "-j",
+        "1:1:1",
+        "-f",
+        "png"
+      ],
+      "seconds": 3.31,
+      "completed_utc": "2026-10-22T11:10:12.074041+00:00"
+    },
+    {
+      "source_name": "1-1000048988.jpg",
+      "source": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\1-1000048988.jpg",
+      "source_sha256": "ca6573e996edd9c090c5f47d26206267cab52b06a74ed3409aaef92dc3ea9805",
+      "source_dimensions": [
+        1280,
+        720
+      ],
+      "output": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\1-1000048988.png",
+      "output_sha256": "19fa221c3c65ef97069e7ab207f01217a41a27a08396ad0efac02a12f16c7a59",
+      "output_dimensions": [
+        2560,
+        1440
+      ],
+      "runtime": {
+        "executable": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "executable_sha256": "7ef2efc4c54e1a963046b3a9b0aee6bca5b1487a7c907373035a10f4187a733d",
+        "model_directory": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "model_files": [
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.bin",
+            "sha256": "5329a9375c9cfb64a60a2903fd8ae6e2851d9b069556bf025dbab9d0216fb27c"
+          },
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.param",
+            "sha256": "9b06073e039ca93d5bd79f6bb42016cd98d5bdefa0e9761df6b22b844c39965f"
+          }
+        ],
+        "noise": 0,
+        "scale": 2,
+        "tile": 256,
+        "gpu": 0,
+        "threads": "1:1:1",
+        "tta": false,
+        "format": "png"
+      },
+      "command": [
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "-i",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\1-1000048988.jpg",
+        "-o",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\1-1000048988.png",
+        "-n",
+        "0",
+        "-s",
+        "2",
+        "-t",
+        "256",
+        "-m",
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "-g",
+        "0",
+        "-j",
+        "1:1:1",
+        "-f",
+        "png"
+      ],
+      "seconds": 3.423,
+      "completed_utc": "2026-10-22T11:10:15.501724+00:00"
+    },
+    {
+      "source_name": "2-1000048977.jpg",
+      "source": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\2-1000048977.jpg",
+      "source_sha256": "a9d3a9bdfb7a14992dc967bffb9e9f1fdfc2f39188d87d59a826ef5eb5159a10",
+      "source_dimensions": [
+        1280,
+        720
+      ],
+      "output": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\2-1000048977.png",
+      "output_sha256": "c26efc348bf478c4df746e97eea72c57ec630a86d94b42a7047e79a543775dfc",
+      "output_dimensions": [
+        2560,
+        1440
+      ],
+      "runtime": {
+        "executable": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "executable_sha256": "7ef2efc4c54e1a963046b3a9b0aee6bca5b1487a7c907373035a10f4187a733d",
+        "model_directory": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "model_files": [
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.bin",
+            "sha256": "5329a9375c9cfb64a60a2903fd8ae6e2851d9b069556bf025dbab9d0216fb27c"
+          },
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.param",
+            "sha256": "9b06073e039ca93d5bd79f6bb42016cd98d5bdefa0e9761df6b22b844c39965f"
+          }
+        ],
+        "noise": 0,
+        "scale": 2,
+        "tile": 256,
+        "gpu": 0,
+        "threads": "1:1:1",
+        "tta": false,
+        "format": "png"
+      },
+      "command": [
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "-i",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\2-1000048977.jpg",
+        "-o",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\2-1000048977.png",
+        "-n",
+        "0",
+        "-s",
+        "2",
+        "-t",
+        "256",
+        "-m",
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "-g",
+        "0",
+        "-j",
+        "1:1:1",
+        "-f",
+        "png"
+      ],
+      "seconds": 3.168,
+      "completed_utc": "2026-10-22T11:10:18.675091+00:00"
+    },
+    {
+      "source_name": "2-1000048981.jpg",
+      "source": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\2-1000048981.jpg",
+      "source_sha256": "35853ae30c7d172780312fb687d71849f1742f6e241df7628adb47dafffbe34c",
+      "source_dimensions": [
+        1280,
+        720
+      ],
+      "output": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\2-1000048981.png",
+      "output_sha256": "2ed41770d778ebfeb415bb2dbc4d15f13134f3fdcc3f4bd29f1e9bf031945b0c",
+      "output_dimensions": [
+        2560,
+        1440
+      ],
+      "runtime": {
+        "executable": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "executable_sha256": "7ef2efc4c54e1a963046b3a9b0aee6bca5b1487a7c907373035a10f4187a733d",
+        "model_directory": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "model_files": [
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.bin",
+            "sha256": "5329a9375c9cfb64a60a2903fd8ae6e2851d9b069556bf025dbab9d0216fb27c"
+          },
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.param",
+            "sha256": "9b06073e039ca93d5bd79f6bb42016cd98d5bdefa0e9761df6b22b844c39965f"
+          }
+        ],
+        "noise": 0,
+        "scale": 2,
+        "tile": 256,
+        "gpu": 0,
+        "threads": "1:1:1",
+        "tta": false,
+        "format": "png"
+      },
+      "command": [
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "-i",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\2-1000048981.jpg",
+        "-o",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\2-1000048981.png",
+        "-n",
+        "0",
+        "-s",
+        "2",
+        "-t",
+        "256",
+        "-m",
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "-g",
+        "0",
+        "-j",
+        "1:1:1",
+        "-f",
+        "png"
+      ],
+      "seconds": 3.555,
+      "completed_utc": "2026-10-22T11:09:38.531824+00:00"
+    },
+    {
+      "source_name": "2-1000048987.jpg",
+      "source": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\2-1000048987.jpg",
+      "source_sha256": "e6be6edfab5df6c817234826f6e8ea40469db2de49fb9d6422a7a3e33044b147",
+      "source_dimensions": [
+        1280,
+        720
+      ],
+      "output": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\2-1000048987.png",
+      "output_sha256": "19c523ef290e799fe78352b97845b45445cf01b36e02495524a48bc429cbde45",
+      "output_dimensions": [
+        2560,
+        1440
+      ],
+      "runtime": {
+        "executable": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "executable_sha256": "7ef2efc4c54e1a963046b3a9b0aee6bca5b1487a7c907373035a10f4187a733d",
+        "model_directory": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "model_files": [
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.bin",
+            "sha256": "5329a9375c9cfb64a60a2903fd8ae6e2851d9b069556bf025dbab9d0216fb27c"
+          },
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.param",
+            "sha256": "9b06073e039ca93d5bd79f6bb42016cd98d5bdefa0e9761df6b22b844c39965f"
+          }
+        ],
+        "noise": 0,
+        "scale": 2,
+        "tile": 256,
+        "gpu": 0,
+        "threads": "1:1:1",
+        "tta": false,
+        "format": "png"
+      },
+      "command": [
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "-i",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\2-1000048987.jpg",
+        "-o",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\2-1000048987.png",
+        "-n",
+        "0",
+        "-s",
+        "2",
+        "-t",
+        "256",
+        "-m",
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "-g",
+        "0",
+        "-j",
+        "1:1:1",
+        "-f",
+        "png"
+      ],
+      "seconds": 3.147,
+      "completed_utc": "2026-10-22T11:10:21.862879+00:00"
+    },
+    {
+      "source_name": "3-1000048978.jpg",
+      "source": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\3-1000048978.jpg",
+      "source_sha256": "e3c998886f4b41b28a65f82daaca81563ffc5e7bd5724c5c1019fcc0b1a11251",
+      "source_dimensions": [
+        1280,
+        720
+      ],
+      "output": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\3-1000048978.png",
+      "output_sha256": "835626865a53c8905a7bdf37759c12c8b6e1db6e75ade5f8f4579659649789c7",
+      "output_dimensions": [
+        2560,
+        1440
+      ],
+      "runtime": {
+        "executable": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "executable_sha256": "7ef2efc4c54e1a963046b3a9b0aee6bca5b1487a7c907373035a10f4187a733d",
+        "model_directory": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "model_files": [
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.bin",
+            "sha256": "5329a9375c9cfb64a60a2903fd8ae6e2851d9b069556bf025dbab9d0216fb27c"
+          },
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.param",
+            "sha256": "9b06073e039ca93d5bd79f6bb42016cd98d5bdefa0e9761df6b22b844c39965f"
+          }
+        ],
+        "noise": 0,
+        "scale": 2,
+        "tile": 256,
+        "gpu": 0,
+        "threads": "1:1:1",
+        "tta": false,
+        "format": "png"
+      },
+      "command": [
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "-i",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\3-1000048978.jpg",
+        "-o",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\3-1000048978.png",
+        "-n",
+        "0",
+        "-s",
+        "2",
+        "-t",
+        "256",
+        "-m",
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "-g",
+        "0",
+        "-j",
+        "1:1:1",
+        "-f",
+        "png"
+      ],
+      "seconds": 3.16,
+      "completed_utc": "2026-10-22T11:10:25.027809+00:00"
+    },
+    {
+      "source_name": "3-1000048982.jpg",
+      "source": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\3-1000048982.jpg",
+      "source_sha256": "cbde5b0aa216b1661a7b142739cfcd00e7eff5203adaf3f014063357dca2cade",
+      "source_dimensions": [
+        1280,
+        720
+      ],
+      "output": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\3-1000048982.png",
+      "output_sha256": "9c2bdbe79c9c0996de09e0bd18449525548ccabfc2fc45ae685e865b4861b0b8",
+      "output_dimensions": [
+        2560,
+        1440
+      ],
+      "runtime": {
+        "executable": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "executable_sha256": "7ef2efc4c54e1a963046b3a9b0aee6bca5b1487a7c907373035a10f4187a733d",
+        "model_directory": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "model_files": [
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.bin",
+            "sha256": "5329a9375c9cfb64a60a2903fd8ae6e2851d9b069556bf025dbab9d0216fb27c"
+          },
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.param",
+            "sha256": "9b06073e039ca93d5bd79f6bb42016cd98d5bdefa0e9761df6b22b844c39965f"
+          }
+        ],
+        "noise": 0,
+        "scale": 2,
+        "tile": 256,
+        "gpu": 0,
+        "threads": "1:1:1",
+        "tta": false,
+        "format": "png"
+      },
+      "command": [
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "-i",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\3-1000048982.jpg",
+        "-o",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\3-1000048982.png",
+        "-n",
+        "0",
+        "-s",
+        "2",
+        "-t",
+        "256",
+        "-m",
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "-g",
+        "0",
+        "-j",
+        "1:1:1",
+        "-f",
+        "png"
+      ],
+      "seconds": 3.235,
+      "completed_utc": "2026-10-22T11:10:28.267646+00:00"
+    },
+    {
+      "source_name": "4-1000048983.jpg",
+      "source": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\4-1000048983.jpg",
+      "source_sha256": "60ff8e1bd7e194b5d77908bde58edd75d6dad9c7025a53549db48ab2d11fcdbb",
+      "source_dimensions": [
+        1280,
+        720
+      ],
+      "output": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\4-1000048983.png",
+      "output_sha256": "63029a42c17e7bd4632c609828707a44870e826f38078f2029e5bb710cf6639e",
+      "output_dimensions": [
+        2560,
+        1440
+      ],
+      "runtime": {
+        "executable": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "executable_sha256": "7ef2efc4c54e1a963046b3a9b0aee6bca5b1487a7c907373035a10f4187a733d",
+        "model_directory": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "model_files": [
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.bin",
+            "sha256": "5329a9375c9cfb64a60a2903fd8ae6e2851d9b069556bf025dbab9d0216fb27c"
+          },
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.param",
+            "sha256": "9b06073e039ca93d5bd79f6bb42016cd98d5bdefa0e9761df6b22b844c39965f"
+          }
+        ],
+        "noise": 0,
+        "scale": 2,
+        "tile": 256,
+        "gpu": 0,
+        "threads": "1:1:1",
+        "tta": false,
+        "format": "png"
+      },
+      "command": [
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "-i",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\4-1000048983.jpg",
+        "-o",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\4-1000048983.png",
+        "-n",
+        "0",
+        "-s",
+        "2",
+        "-t",
+        "256",
+        "-m",
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "-g",
+        "0",
+        "-j",
+        "1:1:1",
+        "-f",
+        "png"
+      ],
+      "seconds": 3.221,
+      "completed_utc": "2026-10-22T11:10:31.492861+00:00"
+    },
+    {
+      "source_name": "4-1000048984.jpg",
+      "source": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\4-1000048984.jpg",
+      "source_sha256": "6cc42a7c8437dcac23016804aa9f0a1a23b3d830a1d7e9effb3474069fc8384b",
+      "source_dimensions": [
+        1280,
+        720
+      ],
+      "output": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\4-1000048984.png",
+      "output_sha256": "a56a8e47130ab5e53745b095f20271e99092a17258ea671a392c389f03c5d425",
+      "output_dimensions": [
+        2560,
+        1440
+      ],
+      "runtime": {
+        "executable": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "executable_sha256": "7ef2efc4c54e1a963046b3a9b0aee6bca5b1487a7c907373035a10f4187a733d",
+        "model_directory": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "model_files": [
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.bin",
+            "sha256": "5329a9375c9cfb64a60a2903fd8ae6e2851d9b069556bf025dbab9d0216fb27c"
+          },
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.param",
+            "sha256": "9b06073e039ca93d5bd79f6bb42016cd98d5bdefa0e9761df6b22b844c39965f"
+          }
+        ],
+        "noise": 0,
+        "scale": 2,
+        "tile": 256,
+        "gpu": 0,
+        "threads": "1:1:1",
+        "tta": false,
+        "format": "png"
+      },
+      "command": [
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "-i",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\4-1000048984.jpg",
+        "-o",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\4-1000048984.png",
+        "-n",
+        "0",
+        "-s",
+        "2",
+        "-t",
+        "256",
+        "-m",
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "-g",
+        "0",
+        "-j",
+        "1:1:1",
+        "-f",
+        "png"
+      ],
+      "seconds": 3.207,
+      "completed_utc": "2026-10-22T11:10:34.704659+00:00"
+    },
+    {
+      "source_name": "5-1000048985.jpg",
+      "source": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\5-1000048985.jpg",
+      "source_sha256": "b7d077905199f91dbfa3b7f962ac4167abc119ee69997c6b129907eaf8645861",
+      "source_dimensions": [
+        1280,
+        720
+      ],
+      "output": "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\5-1000048985.png",
+      "output_sha256": "0adb4abd11cb5c762f6355744b91f235fcca1859ba07aa45c3341f095f4437a9",
+      "output_dimensions": [
+        2560,
+        1440
+      ],
+      "runtime": {
+        "executable": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "executable_sha256": "7ef2efc4c54e1a963046b3a9b0aee6bca5b1487a7c907373035a10f4187a733d",
+        "model_directory": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "model_files": [
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.bin",
+            "sha256": "5329a9375c9cfb64a60a2903fd8ae6e2851d9b069556bf025dbab9d0216fb27c"
+          },
+          {
+            "path": "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet\\noise0_scale2.0x_model.param",
+            "sha256": "9b06073e039ca93d5bd79f6bb42016cd98d5bdefa0e9761df6b22b844c39965f"
+          }
+        ],
+        "noise": 0,
+        "scale": 2,
+        "tile": 256,
+        "gpu": 0,
+        "threads": "1:1:1",
+        "tta": false,
+        "format": "png"
+      },
+      "command": [
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\waifu2x-ncnn-vulkan_waifu2xEX.exe",
+        "-i",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg\\5-1000048985.jpg",
+        "-o",
+        "C:\\Users\\x\\Documents\\ChatGPT\\re\\production\\assets\\cg-2k\\5-1000048985.png",
+        "-n",
+        "0",
+        "-s",
+        "2",
+        "-t",
+        "256",
+        "-m",
+        "D:\\app\\waifu2x\\waifu2x-extension-gui\\waifu2x-ncnn-vulkan\\models-cunet",
+        "-g",
+        "0",
+        "-j",
+        "1:1:1",
+        "-f",
+        "png"
+      ],
+      "seconds": 3.254,
+      "completed_utc": "2026-10-22T11:10:37.964240+00:00"
+    }
+  ]
+}

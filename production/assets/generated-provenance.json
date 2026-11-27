@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-10-21",
+  "path_base": "production directory unless otherwise noted",
+  "generator": "Built-in image_gen.imagegen",
+  "status": "Generated derivatives used as image layers in the editable Blender scene",
+  "original_source_layers_recovered": false,
+  "prompt_record_type": "Purpose summaries; not a verbatim transcript of tool prompts",
+  "assets": [
+    {
+      "id": "finale-background-inpaint-v1",
+      "output": "assets/finale/background-inpaint-v1.png",
+      "source_image": "assets/finale/reference-static-plate.png",
+      "source_video": "../EXAMPLE.mp4",
+      "reference_frame_zero_based": 510,
+      "reference_time_seconds": 17.0,
+      "operation": "Image editing and background inpainting",
+      "prompt_summary": "Remove the small foreground red-and-black woman and her reflection, BABEL title, chronology strip, glass cracks and red particles. Preserve the large illustrated characters, overall layout and background composition; fill removed areas consistently.",
+      "transparent_background": false,
+      "retained_editability": "Background image replacement, object transforms, assembly shards and composition remain editable. Foreground figure, logo, reflection, chronology and cracks are separate scene objects.",
+      "limits": "The character montage is flattened, generated inpainting may alter local artwork, and this is not a recovered original illustration layer or PSD. A background standing silhouette remains in the generated plate.",
+      "sha256": "6b2d74f54821db36bd904f868210f10931c14cc09c5fb90005679d775eb748d7",
+      "source_sha256": "d1a919097b650e781507850f6218e7829ccbaae30995df563a8ae1ebb0df1a37"
+    },
+    {
+      "id": "opening-crystal-background-v1",
+      "output": "assets/opening/crystal-background-v1.png",
+      "source_image": "../analysis/frames/0096.jpg",
+      "source_video": "../EXAMPLE.mp4",
+      "reference_frame_zero_based": 96,
+      "reference_time_seconds": 3.2,
+      "operation": "Image editing and background inpainting",
+      "prompt_summary": "Preserve the reference canvas, letterbox, dark teal crystal field, warm backlight and shallow depth of field. Remove the white flowering plant and the two Chinese subtitle lines, filling those areas with matching background.",
+      "transparent_background": false,
+      "retained_editability": "Image layer position, scale, depth, brightness, camera movement and replacement texture remain editable. Flower and titles are separate layers.",
+      "limits": "Crystal appearance is a flattened reference-derived image, not recovered three-dimensional crystal geometry. Perspective changes are limited to the layered composition.",
+      "sha256": "d8f4ea4c0343c6f6ccc0c213e3d04c025460663f60a9a66da006e25b3f98da55",
+      "source_sha256": "cf9fa9153c3b4413f3b8ffcd0fc8156572cd961158f69107671fd1e233b3b568"
+    },
+    {
+      "id": "opening-white-flower-cutout-v1",
+      "output": "assets/opening/white-flower-cutout-v1.png",
+      "source_image": "../analysis/frames/0096.jpg",
+      "source_video": "../EXAMPLE.mp4",
+      "reference_frame_zero_based": 96,
+      "reference_time_seconds": 3.2,
+      "operation": "Transparent foreground extraction by image editing",
+      "prompt_summary": "Isolate only the white flowering plant from the reference on a transparent background, preserving its appearance and placement in a 16:9 canvas. Exclude crystals, background and subtitles.",
+      "transparent_background": true,
+      "retained_editability": "Independent transparent image plane, position, depth, scale, sway, opacity and texture replacement remain editable.",
+      "limits": "This is a generated raster cutout, not the original source alpha layer or a 3D flower model. Shape and edge details can differ from the reference.",
+      "sha256": "0185346c783a51154a1d31cf47abe03781b2d77ab82f506b00462fb8fb6a3fe7",
+      "source_sha256": "cf9fa9153c3b4413f3b8ffcd0fc8156572cd961158f69107671fd1e233b3b568"
+    },
+    {
+      "id": "finale-background-repaired-v2",
+      "output": "assets/finale/background-repaired-v2.png",
+      "source_images": [
+        "assets/finale/background-inpaint-v1.png",
+        "assets/finale/reference-static-plate.png"
+      ],
+      "operation": "Conservative local AI edit correcting white hair mistaken as clothing",
+      "prompt_summary": "Preserve full montage, positions, faces and painting. Central-left horned white-haired character is a woman. Replace incorrectly invented shoulder shirt and black straps with long white hair using reference anatomy. Keep dark collar. Do not add glass cracks, hole, logo, ruler, foreground figure or particles; these are reconstructed independently in Blender.",
+      "generator": "Built-in image_gen.imagegen",
+      "generated_on": "2026-10-22",
+      "transparent_background": false,
+      "sha256": "d18f7bb24b3cf2fd7bcfbfa3d3aa4eb23a42ed1ef75875c4d234e9e33a954b3a",
+      "limits": "Generated local reconstruction, not recovered original artwork. Hair painted as a flattened illustration layer. Upscaled sibling is traceable in assets/finale/upscale-provenance.json."
+    }
+  ],
+  "rights_note": "The user's reference and CG artwork retain their source rights. Using open-source tools or generated derivatives does not grant new redistribution or commercial-use rights."
+}

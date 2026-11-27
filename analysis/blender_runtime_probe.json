@@ -1,0 +1,18 @@
+{
+  "version": "5.2.2 LTS",
+  "build_hash": "d13f752e3b9c",
+  "background": true,
+  "binary": "D:\\steam\\steamapps\\common\\Blender\\blender.exe",
+  "python_import_bpy": "passed",
+  "default_render_engine": "BLENDER_EEVEE",
+  "cycles_compiled": true,
+  "runtime_capabilities": {
+    "camera_dof": true,
+    "scene_render_motion_blur": true,
+    "shader_image_texture": true,
+    "glare_node": true,
+    "file_output_node": true,
+    "geometry_nodes": true
+  },
+  "scope": "Read-only background Python diagnostic. No scene creation, no file save, no rendering, no add-on installation, no GPU render benchmark."
+}
